@@ -1,23 +1,23 @@
 :root {
-  --color-brand: #00CFFF;
-  --color-forest: #0B1B30;
-  --color-background-main: #F3F7FB;
-  --color-background-soft: #E6EFF7;
-  --color-text-main: #071426;
-  --color-text-sub: #3A506B;
-  --color-border-line: rgba(7, 20, 38, 0.14);
-  --color-border-sub: rgba(0, 207, 255, 0.35);
+  --color-brand: #16A765;
+  --color-forest: #151B18;
+  --color-background-main: #F3F5F4;
+  --color-background-soft: #E6EAE8;
+  --color-text-main: #080B0A;
+  --color-text-sub: #444D48;
+  --color-border-line: rgba(174, 183, 178, 0.35);
+  --color-border-sub: rgba(22, 167, 101, 0.35);
 }
 
 html.dark {
-  --color-brand: #00CFFF;
-  --color-forest: #0B1B30;
-  --color-background-main: #071426;
-  --color-background-soft: #0B1B30;
-  --color-text-main: #FFFFFF;
-  --color-text-sub: #A9B8C9;
-  --color-border-line: rgba(169, 184, 201, 0.14);
-  --color-border-sub: rgba(0, 207, 255, 0.28);
+  --color-brand: #16A765;
+  --color-forest: #151B18;
+  --color-background-main: #080B0A;
+  --color-background-soft: #151B18;
+  --color-text-main: #E8EDE9;
+  --color-text-sub: #A5AEA8;
+  --color-border-line: rgba(174, 183, 178, 0.16);
+  --color-border-sub: rgba(22, 167, 101, 0.32);
 }
 
 *,
@@ -125,8 +125,8 @@ h1, h2, h3, h4 {
 
 .acharya-blueprint-bg {
   background-image:
-    linear-gradient(to right, rgba(0, 207, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 207, 255, 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgba(22, 167, 101, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 167, 101, 0.06) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
@@ -176,7 +176,7 @@ h1, h2, h3, h4 {
 }
 
 .acharya-story-panel-1 {
-  background: linear-gradient(135deg, #071426 0%, #0B1B30 100%);
+  background: linear-gradient(135deg, #080B0A 0%, #151B18 100%);
 }
 
 /* Precision CAD Vector Styling */
@@ -434,8 +434,8 @@ section {
 
 /* Footer Redesign (Dark Green + Black) */
 footer {
-  background-color: #071426;
-  border-top: 1px solid rgba(0, 207, 255, 0.22);
+  background-color: #080B0A;
+  border-top: 1px solid rgba(174, 183, 178, 0.2);
   padding-top: 3.5rem;
   padding-bottom: 2.5rem;
 }
@@ -576,22 +576,22 @@ footer {
   display: flex;
   flex-direction: column;
   height: 100%;
-  background-color: #0B1B30;
-  border: 1px solid rgba(0, 207, 255, 0.22);
+  background-color: #151B18;
+  border: 1px solid rgba(174, 183, 178, 0.22);
   border-radius: 0.5rem;
   overflow: hidden;
   transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
 }
 
 #archive-projects-carousel [data-blossom-slide="true"] > a:hover {
-  border-color: #00CFFF;
-  box-shadow: 0 0 0 1px rgba(0, 207, 255, 0.3), 0 12px 28px -8px rgba(0, 207, 255, 0.22);
+  border-color: #25D982;
+  box-shadow: 0 0 0 1px rgba(37, 217, 130, 0.28), 0 12px 28px -8px rgba(22, 167, 101, 0.22);
   transform: translateY(-3px);
 }
 
 #archive-projects-carousel .acharya-archive-media {
-  background-color: #071426;
-  border-bottom: 1px solid rgba(0, 207, 255, 0.18);
+  background-color: #080B0A;
+  border-bottom: 1px solid rgba(174, 183, 178, 0.16);
   border-radius: 0;
 }
 
@@ -614,7 +614,7 @@ footer {
 
 #archive-projects-carousel [data-blossom-slide="true"] > a > div:last-child > span:last-child {
   margin-top: auto;
-  color: #00CFFF;
+  color: #25D982;
 }
 
 @media (prefers-reduced-motion: reduce) {
