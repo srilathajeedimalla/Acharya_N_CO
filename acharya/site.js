@@ -86,4 +86,22 @@
       window.location.href = mailtoUrl;
     });
   }
+
+  // Carousel / Pagination Controls (blossom-prev / blossom-next)
+  document.querySelectorAll('[blossom-prev], [blossom-next]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.getAttribute('aria-controls');
+      const container = targetId ? document.getElementById(targetId) : null;
+      if (!container) return;
+
+      const track = container.matches('[blossom-carousel]')
+        ? container
+        : container.querySelector('[blossom-carousel]') || container;
+      const slide = track.querySelector('[data-blossom-slide="true"]');
+      const step = slide ? slide.getBoundingClientRect().width + 16 : track.clientWidth * 0.8;
+      const direction = btn.hasAttribute('blossom-prev') ? -1 : 1;
+
+      track.scrollBy({ left: direction * step, behavior: 'smooth' });
+    });
+  });
 })();
