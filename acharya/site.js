@@ -1,0 +1,89 @@
+(() => {
+  const root = document.documentElement;
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
+
+  function applyTheme(isDark) {
+    root.classList.toggle('dark', isDark);
+    root.style.colorScheme = isDark ? 'dark' : 'light';
+    toggles.forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(isDark));
+      btn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      const sun = btn.querySelector('[data-icon-sun]');
+      const moon = btn.querySelector('[data-icon-moon]');
+      if (sun) sun.hidden = !isDark;
+      if (moon) moon.hidden = isDark;
+    });
+  }
+
+  const saved = localStorage.getItem('acharya-theme');
+  applyTheme(saved ? saved === 'dark' : true);
+
+  toggles.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nextDark = !root.classList.contains('dark');
+      localStorage.setItem('acharya-theme', nextDark ? 'dark' : 'light');
+      applyTheme(nextDark);
+    });
+  });
+
+  // FAQ Accordion
+  const triggers = document.querySelectorAll('[data-slot="accordion-trigger"]');
+  triggers.forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const expanded = trigger.getAttribute('aria-expanded') === 'true';
+      const panelId = trigger.getAttribute('aria-controls');
+      const panel = panelId ? document.getElementById(panelId) : null;
+      const item = trigger.closest('[data-slot="accordion-item"]');
+      const nextState = expanded ? 'closed' : 'open';
+
+      trigger.setAttribute('aria-expanded', String(!expanded));
+      trigger.setAttribute('data-state', nextState);
+      if (item) item.setAttribute('data-state', nextState);
+      if (panel) {
+        panel.setAttribute('data-state', nextState);
+        panel.hidden = expanded;
+      }
+    });
+  });
+
+  // Contact Enquiry Form (mailto fallback, no false backend success claim)
+  const form = document.getElementById('acharya-enquiry-form');
+  const statusEl = document.getElementById('enquiry-status');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = form.querySelector('#enquiry-name')?.value.trim() || '';
+      const email = form.querySelector('#enquiry-email')?.value.trim() || '';
+      const company = form.querySelector('#enquiry-company')?.value.trim() || 'N/A';
+      const category = form.querySelector('#enquiry-category')?.value || 'General Engineering Enquiry';
+      const requirements = form.querySelector('#enquiry-requirements')?.value.trim() || '';
+      const fileInput = form.querySelector('#enquiry-file');
+      const fileName = fileInput && fileInput.files && fileInput.files[0] ? fileInput.files[0].name : '';
+
+      if (!name || !email || !requirements) {
+        if (statusEl) statusEl.textContent = 'Please fill in Name, Email, and Project Requirements.';
+        return;
+      }
+
+      const subject = `[Acharya N Co Enquiry] ${category} - ${name}`;
+      const bodyLines = [
+        `Name: ${name}`,
+        `Email: ${email}`,
+        `Company: ${company}`,
+        `Category: ${category}`,
+        '',
+        'Project Requirements:',
+        requirements
+      ];
+      if (fileName) {
+        bodyLines.push('', `Selected reference file (please attach manually): ${fileName}`);
+      }
+
+      const mailtoUrl = `mailto:kacharya1903@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+      if (statusEl) {
+        statusEl.textContent = 'Opening your email client with the pre-filled enquiry. Please send it there (and attach any reference file).';
+      }
+      window.location.href = mailtoUrl;
+    });
+  }
+})();
