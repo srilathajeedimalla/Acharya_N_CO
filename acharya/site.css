@@ -1,21 +1,23 @@
 :root {
-  --color-brand: #059669;
-  --color-background-main: #f4fbf7;
-  --color-background-soft: #e6f4ec;
-  --color-text-main: #06140e;
-  --color-text-sub: #365347;
-  --color-border-line: rgba(5, 150, 105, 0.18);
-  --color-border-sub: rgba(5, 150, 105, 0.32);
+  --color-brand: #16A34A;
+  --color-forest: #0B3D26;
+  --color-background-main: #F3F6F3;
+  --color-background-soft: #E5ECE6;
+  --color-text-main: #101712;
+  --color-text-sub: #36453C;
+  --color-border-line: rgba(16, 23, 18, 0.14);
+  --color-border-sub: rgba(22, 163, 74, 0.32);
 }
 
 html.dark {
-  --color-brand: #10b981;
-  --color-background-main: #050a07;
-  --color-background-soft: #0b1610;
-  --color-text-main: #ecfdf5;
-  --color-text-sub: #9ca3af;
-  --color-border-line: rgba(16, 185, 129, 0.18);
-  --color-border-sub: rgba(16, 185, 129, 0.32);
+  --color-brand: #16A34A;
+  --color-forest: #0B3D26;
+  --color-background-main: #101712;
+  --color-background-soft: #202A24;
+  --color-text-main: #FFFFFF;
+  --color-text-sub: #CBD5CE;
+  --color-border-line: rgba(203, 213, 206, 0.14);
+  --color-border-sub: rgba(22, 163, 74, 0.35);
 }
 
 *,
@@ -76,7 +78,7 @@ svg {
 .acharya-glass-nav {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  background-color: color-mix(in srgb, var(--color-background-main) 84%, transparent);
+  background-color: color-mix(in srgb, var(--color-background-main) 88%, transparent);
   border-bottom: 1px solid var(--color-border-line);
 }
 
@@ -113,13 +115,14 @@ svg {
 }
 
 .acharya-theme-toggle:hover {
-  background-color: color-mix(in srgb, var(--color-brand) 15%, var(--color-background-soft));
+  background-color: var(--color-forest);
+  color: #FFFFFF;
 }
 
 .acharya-blueprint-bg {
   background-image:
-    linear-gradient(to right, rgba(16, 185, 129, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(16, 185, 129, 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgba(22, 163, 74, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 163, 74, 0.08) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
