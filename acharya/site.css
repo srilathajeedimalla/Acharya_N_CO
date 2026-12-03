@@ -1,23 +1,23 @@
 :root {
-  --color-brand: #16A34A;
-  --color-forest: #0B3D26;
-  --color-background-main: #F3F6F3;
-  --color-background-soft: #E5ECE6;
-  --color-text-main: #101712;
-  --color-text-sub: #36453C;
-  --color-border-line: rgba(16, 23, 18, 0.14);
-  --color-border-sub: rgba(22, 163, 74, 0.32);
+  --color-brand: #00CFFF;
+  --color-forest: #0B1B30;
+  --color-background-main: #F3F7FB;
+  --color-background-soft: #E6EFF7;
+  --color-text-main: #071426;
+  --color-text-sub: #3A506B;
+  --color-border-line: rgba(7, 20, 38, 0.14);
+  --color-border-sub: rgba(0, 207, 255, 0.35);
 }
 
 html.dark {
-  --color-brand: #16A34A;
-  --color-forest: #0B3D26;
-  --color-background-main: #101712;
-  --color-background-soft: #202A24;
+  --color-brand: #00CFFF;
+  --color-forest: #0B1B30;
+  --color-background-main: #071426;
+  --color-background-soft: #0B1B30;
   --color-text-main: #FFFFFF;
-  --color-text-sub: #CBD5CE;
-  --color-border-line: rgba(203, 213, 206, 0.14);
-  --color-border-sub: rgba(22, 163, 74, 0.35);
+  --color-text-sub: #A9B8C9;
+  --color-border-line: rgba(169, 184, 201, 0.14);
+  --color-border-sub: rgba(0, 207, 255, 0.28);
 }
 
 *,
@@ -119,10 +119,14 @@ svg {
   color: #FFFFFF;
 }
 
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+}
+
 .acharya-blueprint-bg {
   background-image:
-    linear-gradient(to right, rgba(22, 163, 74, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(22, 163, 74, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(0, 207, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 207, 255, 0.06) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
@@ -172,7 +176,7 @@ svg {
 }
 
 .acharya-story-panel-1 {
-  background: linear-gradient(135deg, #101712 0%, #0B3D26 100%);
+  background: linear-gradient(135deg, #071426 0%, #0B1B30 100%);
 }
 
 /* Precision CAD Vector Styling */
@@ -430,8 +434,8 @@ section {
 
 /* Footer Redesign (Dark Green + Black) */
 footer {
-  background-color: #101712;
-  border-top: 1px solid rgba(22, 163, 74, 0.22);
+  background-color: #071426;
+  border-top: 1px solid rgba(0, 207, 255, 0.22);
   padding-top: 3.5rem;
   padding-bottom: 2.5rem;
 }
