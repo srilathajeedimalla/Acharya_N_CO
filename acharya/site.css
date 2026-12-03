@@ -690,15 +690,15 @@ footer {
 
 #archive-projects-carousel .acharya-archive-media img {
   transform-style: preserve-3d;
-  animation: acharya-cad-3d-orbit 10s ease-in-out infinite;
+  animation: acharya-cad-3d-orbit 7s ease-in-out infinite;
 }
 
 @keyframes acharya-cad-3d-orbit {
   0%, 100% {
-    transform: rotateY(-6deg) rotateX(2deg) translateY(0px);
+    transform: rotateY(-12deg) rotateX(4deg) translateY(0px) scale(1);
   }
   50% {
-    transform: rotateY(6deg) rotateX(-2deg) translateY(-4px);
+    transform: rotateY(12deg) rotateX(-4deg) translateY(-6px) scale(1.03);
   }
 }
 
