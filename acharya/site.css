@@ -683,6 +683,32 @@ footer {
   }
 }
 
+/* Continuous 3D Orbit Animation for Archive CAD Renders */
+#archive-projects-carousel .acharya-archive-media {
+  perspective: 900px;
+}
+
+#archive-projects-carousel .acharya-archive-media img {
+  transform-style: preserve-3d;
+  animation: acharya-cad-3d-orbit 10s ease-in-out infinite;
+}
+
+@keyframes acharya-cad-3d-orbit {
+  0%, 100% {
+    transform: rotateY(-6deg) rotateX(2deg) translateY(0px);
+  }
+  50% {
+    transform: rotateY(6deg) rotateX(-2deg) translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #archive-projects-carousel .acharya-archive-media img {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   #disciplines .acharya-card-graphic svg,
   #disciplines .acharya-card-graphic svg * {
