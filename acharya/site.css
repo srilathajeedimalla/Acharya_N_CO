@@ -570,3 +570,58 @@ footer {
     transition: none;
   }
 }
+
+/* Archive Carousel & CAD Gallery Animations (Navy + Electric Cyan) */
+#archive-projects-carousel [data-blossom-slide="true"] > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #0B1B30;
+  border: 1px solid rgba(0, 207, 255, 0.22);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+#archive-projects-carousel [data-blossom-slide="true"] > a:hover {
+  border-color: #00CFFF;
+  box-shadow: 0 0 0 1px rgba(0, 207, 255, 0.3), 0 12px 28px -8px rgba(0, 207, 255, 0.22);
+  transform: translateY(-3px);
+}
+
+#archive-projects-carousel .acharya-archive-media {
+  background-color: #071426;
+  border-bottom: 1px solid rgba(0, 207, 255, 0.18);
+  border-radius: 0;
+}
+
+#archive-projects-carousel .acharya-archive-media img,
+#archive-projects-carousel .acharya-archive-media video {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#archive-projects-carousel [data-blossom-slide="true"] > a:hover .acharya-archive-media img,
+#archive-projects-carousel [data-blossom-slide="true"] > a:hover .acharya-archive-media video {
+  transform: scale(1.03);
+}
+
+#archive-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+#archive-projects-carousel [data-blossom-slide="true"] > a > div:last-child > span:last-child {
+  margin-top: auto;
+  color: #00CFFF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #archive-projects-carousel [data-blossom-slide="true"] > a,
+  #archive-projects-carousel .acharya-archive-media img,
+  #archive-projects-carousel .acharya-archive-media video {
+    transition: none;
+    transform: none;
+  }
+}
