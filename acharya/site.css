@@ -626,32 +626,54 @@ footer {
   }
 }
 
-/* Disciplines SVG Blueprint Animations */
+/* Disciplines SVG Blueprint Animations (Continuous Loop) */
 #disciplines .acharya-card-graphic svg {
   transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), filter 0.38s ease;
 }
 
 #disciplines article:hover .acharya-card-graphic svg {
   transform: scale(1.03);
-  filter: drop-shadow(0 0 10px rgba(22, 167, 101, 0.28));
+  filter: drop-shadow(0 0 12px rgba(22, 167, 101, 0.32));
 }
 
 #disciplines .acharya-card-graphic svg path:not([stroke-dasharray]),
 #disciplines .acharya-card-graphic svg rect:not([stroke-dasharray]),
-#disciplines .acharya-card-graphic svg circle:not([stroke-dasharray]),
 #disciplines .acharya-card-graphic svg line:not([stroke-dasharray]) {
-  stroke-dasharray: 420;
-  stroke-dashoffset: 420;
-  animation: acharya-svg-draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: acharya-svg-loop 4.8s ease-in-out infinite;
 }
 
-#disciplines article:hover .acharya-card-graphic svg [stroke-dasharray] {
-  animation: acharya-dash-flow 1.4s linear infinite;
+#disciplines .acharya-card-graphic svg circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: acharya-circle-motion 3.6s ease-in-out infinite;
 }
 
-@keyframes acharya-svg-draw {
-  to {
+#disciplines .acharya-card-graphic svg [stroke-dasharray] {
+  animation: acharya-dash-flow 1.8s linear infinite;
+}
+
+@keyframes acharya-svg-loop {
+  0% {
+    stroke-dashoffset: 1200;
+  }
+  45%, 80% {
     stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -1200;
+  }
+}
+
+@keyframes acharya-circle-motion {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.06) rotate(180deg);
+    opacity: 1;
   }
 }
 
