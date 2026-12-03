@@ -625,3 +625,47 @@ footer {
     transform: none;
   }
 }
+
+/* Disciplines SVG Blueprint Animations */
+#disciplines .acharya-card-graphic svg {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), filter 0.38s ease;
+}
+
+#disciplines article:hover .acharya-card-graphic svg {
+  transform: scale(1.03);
+  filter: drop-shadow(0 0 10px rgba(22, 167, 101, 0.28));
+}
+
+#disciplines .acharya-card-graphic svg path:not([stroke-dasharray]),
+#disciplines .acharya-card-graphic svg rect:not([stroke-dasharray]),
+#disciplines .acharya-card-graphic svg circle:not([stroke-dasharray]),
+#disciplines .acharya-card-graphic svg line:not([stroke-dasharray]) {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  animation: acharya-svg-draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+#disciplines article:hover .acharya-card-graphic svg [stroke-dasharray] {
+  animation: acharya-dash-flow 1.4s linear infinite;
+}
+
+@keyframes acharya-svg-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes acharya-dash-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #disciplines .acharya-card-graphic svg,
+  #disciplines .acharya-card-graphic svg * {
+    animation: none !important;
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
