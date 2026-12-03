@@ -283,3 +283,38 @@ section {
   line-height: 1.35;
   font-weight: 600;
 }
+
+/* Featured Project Cards Alignment & Image Sizing */
+#featured-projects-carousel [data-blossom-slide="true"] > a {
+  background-color: #202A24;
+  border: 1px solid rgba(22, 163, 74, 0.28);
+  align-items: stretch;
+  height: auto !important;
+  aspect-ratio: auto !important;
+}
+
+#featured-projects-carousel [data-blossom-slide="true"] > a > div:first-child {
+  flex: 1 1 52%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+}
+
+#featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+  flex: 1 1 48%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #101712;
+  padding: 1.25rem;
+  min-height: 240px;
+}
+
+#featured-projects-carousel [data-blossom-slide="true"] img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  object-position: center;
+}
