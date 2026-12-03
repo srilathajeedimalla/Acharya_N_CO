@@ -124,4 +124,27 @@
     updateClock();
     setInterval(updateClock, 30000);
   }
+
+  // Lightweight Scroll Reveal (respects prefers-reduced-motion)
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sections = document.querySelectorAll('main > section');
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    sections.forEach((sec, idx) => {
+      if (idx > 0) {
+        sec.classList.add('acharya-reveal');
+        observer.observe(sec);
+      }
+    });
+  }
 })();
