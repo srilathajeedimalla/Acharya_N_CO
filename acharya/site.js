@@ -104,4 +104,24 @@
       track.scrollBy({ left: direction * step, behavior: 'smooth' });
     });
   });
+
+  // Live Hyderabad IST Clock
+  const clockEl = document.getElementById('hyderabad-clock');
+  if (clockEl) {
+    const updateClock = () => {
+      try {
+        const istTime = new Intl.DateTimeFormat('en-IN', {
+          timeZone: 'Asia/Kolkata',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).format(new Date());
+        clockEl.textContent = `Hyderabad · ${istTime} IST`;
+      } catch {
+        clockEl.textContent = 'Hyderabad · IST';
+      }
+    };
+    updateClock();
+    setInterval(updateClock, 30000);
+  }
 })();
