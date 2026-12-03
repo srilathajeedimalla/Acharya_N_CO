@@ -318,3 +318,32 @@ section {
   object-fit: contain;
   object-position: center;
 }
+
+/* Disciplines Section Cards */
+#disciplines article {
+  background-color: #202A24;
+  border-color: rgba(22, 163, 74, 0.24);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#disciplines article:hover {
+  border-color: #16A34A;
+  box-shadow: 0 8px 24px -8px rgba(22, 163, 74, 0.22);
+}
+
+#disciplines .acharya-card-graphic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  #featured-projects-carousel [data-blossom-slide="true"] > a > div:first-child {
+    flex: 1 1 48%;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+    flex: 1 1 52%;
+  }
+}
