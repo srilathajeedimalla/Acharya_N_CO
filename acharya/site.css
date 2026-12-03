@@ -142,3 +142,35 @@ svg {
   background-color: var(--color-background-soft);
   color: var(--color-text-main);
 }
+
+/* Carousel / Pagination & CAD Media Containers */
+[blossom-carousel="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+[blossom-carousel="true"]::-webkit-scrollbar {
+  display: none;
+}
+
+.acharya-archive-media {
+  background-color: #202A24;
+  border-color: rgba(22, 163, 74, 0.28);
+}
+
+.acharya-archive-media img {
+  object-fit: contain;
+  background-color: #101712;
+}
+
+.acharya-story-panel-1 {
+  background: linear-gradient(135deg, #101712 0%, #0B3D26 100%);
+}
