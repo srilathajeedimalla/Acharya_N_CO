@@ -1368,3 +1368,126 @@ main section[id] {
     transition: none !important;
   }
 }
+
+
+/* =========================================
+   FIXED STICKY GLASS NAVBAR
+   ACHARYA N CO
+   ========================================= */
+
+/* Reserve space for the fixed navbar */
+body {
+  padding-top: 64px !important;
+}
+
+/* Desktop and mobile navbar */
+header.acharya-glass-nav {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 99999 !important;
+
+  background: rgba(3, 17, 10, 0.82) !important;
+
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+
+  border-bottom: 1px solid rgba(0, 255, 136, 0.35) !important;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+  transition: background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Navbar content */
+header.acharya-glass-nav nav {
+  min-height: 64px;
+}
+
+/* Keep logo visible */
+.acharya-wordmark {
+  color: #ffffff !important;
+}
+
+/* Navigation links */
+.acharya-nav-list a {
+  color: #ffffff !important;
+  transition: color 0.3s ease;
+}
+
+.acharya-nav-list a:hover {
+  color: #00ff88 !important;
+}
+
+/* Green underline */
+.acharya-nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  height: 2px;
+  background: #00ff88;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.acharya-nav-list a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Mobile navigation drawer */
+#mobile-nav-drawer {
+  position: fixed !important;
+  top: 64px !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 99998 !important;
+
+  background: rgba(3, 17, 10, 0.96) !important;
+
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+
+  border-bottom: 1px solid rgba(0, 255, 136, 0.3);
+
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+}
+
+/* Mobile links */
+#mobile-nav-drawer a {
+  color: #ffffff !important;
+}
+
+#mobile-nav-drawer a:hover {
+  color: #00ff88 !important;
+  background: rgba(0, 255, 136, 0.1);
+}
+
+/* Prevent section headings hiding under navbar */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+main section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  body {
+    padding-top: 64px !important;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  body {
+    padding-top: 64px !important;
+  }
+}
