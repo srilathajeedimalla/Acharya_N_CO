@@ -1657,3 +1657,111 @@ main video {
     font-size: clamp(30px, 5vw, 44px);
   }
 }
+
+/* Comprehensive Responsive Polish Across All Devices */
+@media (max-width: 767px) {
+  main > section:first-of-type {
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+    background-position: center bottom;
+  }
+
+  #hero-h1 {
+    font-size: 2rem !important;
+    line-height: 2.35rem !important;
+  }
+
+  #hero-cta-row .flex.flex-wrap {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #hero-cta-row a[data-slot="button"],
+  #hero-cta-row a[href^="mailto:"] {
+    width: 100%;
+    justify-content: center;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] > a {
+    flex-direction: column !important;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+    min-height: 180px;
+    padding: 1rem;
+  }
+
+  .acharya-whatsapp-fab {
+    right: 1rem;
+    bottom: 1rem;
+    width: 2.875rem;
+    height: 2.875rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  main > section:first-of-type {
+    min-height: 70vh;
+    background-position: 75% center;
+  }
+
+  #hero-h1 {
+    font-size: 2.75rem !important;
+    line-height: 3.1rem !important;
+  }
+}
+
+/* Comprehensive Responsive Polish Across All Devices */
+@media (max-width: 767px) {
+  main > section:first-of-type {
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+    background-position: center bottom;
+  }
+
+  #hero-h1 {
+    font-size: 2rem !important;
+    line-height: 2.35rem !important;
+  }
+
+  #hero-cta-row .flex.flex-wrap {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #hero-cta-row a[data-slot="button"],
+  #hero-cta-row a[href^="mailto:"] {
+    width: 100%;
+    justify-content: center;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] > a {
+    flex-direction: column !important;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+    min-height: 180px;
+    padding: 1rem;
+  }
+
+  .acharya-whatsapp-fab {
+    right: 1rem;
+    bottom: 1rem;
+    width: 2.875rem;
+    height: 2.875rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  main > section:first-of-type {
+    min-height: 70vh;
+    background-position: 75% center;
+  }
+
+  #hero-h1 {
+    font-size: 2.75rem !important;
+    line-height: 3.1rem !important;
+  }
+}
