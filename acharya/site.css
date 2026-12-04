@@ -729,11 +729,12 @@ footer {
 
 #hero-drawing-wrap {
   max-width: 100%;
-  border: 1px solid rgba(22, 167, 101, 0.24);
-  background-color: rgba(21, 27, 24, 0.6);
+  width: 100% !important;
+  border: 1px solid rgba(0, 255, 136, 0.28);
+  background: radial-gradient(circle at 60% 50%, rgba(0, 255, 136, 0.08), rgba(5, 10, 7, 0.85) 70%);
   border-radius: 0.75rem;
   padding: 1rem;
-  box-shadow: 0 20px 50px -15px rgba(22, 167, 101, 0.18);
+  box-shadow: 0 20px 50px -15px rgba(0, 255, 136, 0.22);
   animation: acharya-hero-scale 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
 }
 
