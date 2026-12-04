@@ -1491,3 +1491,441 @@ main section[id] {
     padding-top: 64px !important;
   }
 }
+
+/* =====================================================
+   ACHARYA N CO - COMPLETE RESPONSIVE DESIGN
+   Desktop | Laptop | Tablet | Mobile
+   ===================================================== */
+
+/* ---------- GLOBAL RESPONSIVE SETTINGS ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+main {
+  width: 100%;
+  min-width: 0;
+}
+
+main section[id] {
+  scroll-margin-top: 85px;
+}
+
+/* ---------- RESPONSIVE CONTAINER ---------- */
+
+.grid-layout {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(16px, 4vw, 40px);
+  padding-right: clamp(16px, 4vw, 40px);
+}
+
+/* =====================================================
+   NAVIGATION RESPONSIVENESS
+   ===================================================== */
+
+/* Desktop navigation */
+@media (min-width: 1024px) {
+
+  header.acharya-glass-nav.hidden {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+
+    width: 100%;
+    background: rgba(3, 16, 10, 0.84) !important;
+
+    backdrop-filter: blur(24px) saturate(170%);
+    -webkit-backdrop-filter: blur(24px) saturate(170%);
+
+    border-bottom: 1px solid rgba(0, 255, 136, 0.24);
+  }
+
+  header.acharya-glass-nav.hidden>.grid-layout {
+    min-height: 76px;
+  }
+
+  header.acharya-glass-nav.hidden nav {
+    min-height: 76px;
+  }
+
+  /* Center navigation */
+  .acharya-nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(8px, 1.5vw, 24px);
+  }
+
+  .acharya-nav-list a {
+    white-space: nowrap;
+    font-size: clamp(12px, 1vw, 14px);
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+
+  /* Brand */
+  .acharya-wordmark {
+    flex-shrink: 0;
+    gap: 10px;
+    white-space: nowrap;
+  }
+
+  .acharya-wordmark img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+  }
+
+  /* Right-side buttons */
+  header.acharya-glass-nav.hidden nav>div:last-child {
+    flex-shrink: 0;
+    gap: clamp(5px, 0.8vw, 12px);
+  }
+
+  header.acharya-glass-nav.hidden a[data-slot="button"] {
+    white-space: nowrap;
+    padding-left: clamp(9px, 1vw, 16px);
+    padding-right: clamp(9px, 1vw, 16px);
+  }
+
+  /* Smaller desktop and laptop widths */
+  @media (max-width: 1199px) {
+    .acharya-nav-list {
+      gap: 5px;
+    }
+
+    header.acharya-glass-nav.hidden nav>div:last-child {
+      gap: 5px;
+    }
+
+    header.acharya-glass-nav.hidden nav>div:last-child a:last-child {
+      display: none;
+    }
+
+    .acharya-wordmark-text {
+      font-size: 14px;
+    }
+  }
+}
+
+/* =====================================================
+   TABLET - 768px TO 1023px
+   ===================================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  header.acharya-glass-nav:not(.hidden) {
+    position: sticky !important;
+    top: 0;
+    z-index: 9999;
+
+    background: rgba(3, 16, 10, 0.9) !important;
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border-bottom: 1px solid rgba(0, 255, 136, 0.24);
+  }
+
+  .grid-layout {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  #hero-h1 {
+    font-size: clamp(42px, 6vw, 60px);
+    line-height: 1.08;
+  }
+
+  #hero-subhead {
+    max-width: 600px;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .acharya-workproof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #deliverables .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =====================================================
+   MOBILE - 480px TO 767px
+   ===================================================== */
+
+@media (min-width: 480px) and (max-width: 767px) {
+
+  .grid-layout {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  #hero-h1 {
+    font-size: clamp(38px, 8vw, 50px);
+    line-height: 1.1;
+  }
+
+  #hero-subhead {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  #hero-cta-row {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #hero-cta-row>div:first-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  #hero-cta-row a {
+    max-width: 100%;
+  }
+
+  .acharya-workproof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #deliverables .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mobile-nav-drawer {
+    padding: 18px 22px;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE - 320px TO 479px
+   ===================================================== */
+
+@media (max-width: 479px) {
+
+  .grid-layout {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Mobile header */
+  header.acharya-glass-nav:not(.hidden)>div {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .acharya-wordmark {
+    gap: 7px;
+    font-size: 14px;
+  }
+
+  .acharya-wordmark-text {
+    font-size: 14px;
+  }
+
+  .acharya-wordmark img {
+    width: 36px;
+    height: 36px;
+  }
+
+  header.acharya-glass-nav button {
+    min-width: 36px;
+    min-height: 36px;
+  }
+
+  /* Hero section */
+  #hero-h1 {
+    font-size: clamp(34px, 10vw, 43px);
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+    overflow-wrap: break-word;
+  }
+
+  #hero-subhead {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  #hero-badge {
+    max-width: 100%;
+    font-size: 12px;
+  }
+
+  #hero-cta-row {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #hero-cta-row>div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    width: 100%;
+  }
+
+  #hero-cta-row>div:first-child>a {
+    width: 100%;
+    min-height: 48px;
+    justify-content: center;
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+
+  #hero-cta-row>div:last-child {
+    margin-top: 24px;
+  }
+
+  /* Cards */
+  .acharya-workproof-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #deliverables .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Images */
+  .acharya-workproof-card img,
+  #disciplines img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  /* Mobile menu */
+  #mobile-nav-drawer {
+    padding: 16px;
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+  }
+
+  #mobile-nav-drawer a {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* =====================================================
+   EXTRA SMALL DEVICES - 320px
+   ===================================================== */
+
+@media (max-width: 359px) {
+
+  .acharya-wordmark-text {
+    font-size: 12px;
+  }
+
+  .acharya-wordmark {
+    gap: 5px;
+  }
+
+  #hero-h1 {
+    font-size: 33px;
+  }
+
+  .grid-layout {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  #hero-cta-row>div:first-child>a {
+    font-size: 12px;
+  }
+}
+
+/* =====================================================
+   LARGE DESKTOP - 1440px AND ABOVE
+   ===================================================== */
+
+@media (min-width: 1440px) {
+
+  .grid-layout {
+    max-width: 1400px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  #hero-h1 {
+    font-size: clamp(60px, 5vw, 76px);
+  }
+
+  #hero-subhead {
+    font-size: 20px;
+    max-width: 680px;
+  }
+}
+
+/* =====================================================
+   LANDSCAPE MOBILE
+   ===================================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  #mobile-nav-drawer {
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+  }
+
+  #hero-h1 {
+    font-size: clamp(30px, 5vw, 44px);
+  }
+}
+
+/* =====================================================
+   ACCESSIBILITY
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
