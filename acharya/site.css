@@ -1491,3 +1491,225 @@ main section[id] {
     padding-top: 64px !important;
   }
 }
+
+
+
+/* ============================================
+   ACHARYA N CO - PREMIUM GLASS NAVIGATION
+   ============================================ */
+
+/* Main desktop and mobile navbar */
+header.acharya-glass-nav {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9999 !important;
+
+  background: rgba(3, 16, 10, 0.82) !important;
+
+  backdrop-filter: blur(24px) saturate(170%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(170%) !important;
+
+  border-bottom: 1px solid rgba(0, 255, 136, 0.22) !important;
+
+  box-shadow:
+    0 5px 25px rgba(0, 0, 0, 0.25),
+    0 1px 0 rgba(0, 255, 136, 0.06);
+
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Desktop header height */
+header.acharya-glass-nav.lg\:block>.grid-layout {
+  min-height: 76px;
+}
+
+/* Desktop navigation alignment */
+header.acharya-glass-nav.lg\:block>.grid-layout>nav {
+  height: 76px;
+  min-height: 76px;
+}
+
+/* Brand logo */
+.acharya-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+  color: #ffffff !important;
+  font-weight: 650;
+  letter-spacing: -0.4px;
+}
+
+.acharya-wordmark img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Center navigation group */
+.acharya-nav-list {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 24px !important;
+
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual navigation links */
+.acharya-nav-list a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 76px;
+  padding: 0 7px !important;
+
+  color: rgba(245, 250, 247, 0.88) !important;
+
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.15px;
+
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+/* Elegant green underline */
+.acharya-nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 19px;
+
+  height: 2px;
+  border-radius: 5px;
+
+  background: #00ed91;
+
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.acharya-nav-list a:hover {
+  color: #00ff99 !important;
+}
+
+.acharya-nav-list a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Right-side action buttons */
+header.acharya-glass-nav.lg\:block>.grid-layout>nav>div:last-child {
+  gap: 14px !important;
+}
+
+/* Theme toggle */
+.acharya-theme-toggle {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(0, 255, 136, 0.28);
+  border-radius: 10px;
+
+  background: rgba(0, 255, 136, 0.06);
+  color: #00ff99;
+
+  transition: all 0.3s ease;
+}
+
+.acharya-theme-toggle:hover {
+  background: rgba(0, 255, 136, 0.14);
+  border-color: #00ff99;
+  box-shadow: 0 0 16px rgba(0, 255, 136, 0.15);
+}
+
+/* WhatsApp and brief buttons */
+header.acharya-glass-nav a[data-slot="button"] {
+  min-height: 42px;
+  padding: 0 17px;
+
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+header.acharya-glass-nav a[data-slot="button"]:hover {
+  border-color: #00ff99;
+  transform: translateY(-2px);
+}
+
+/* Mobile navbar */
+@media (max-width: 1023px) {
+  header.acharya-glass-nav {
+    background: rgba(3, 16, 10, 0.92) !important;
+  }
+
+  header.acharya-glass-nav .acharya-wordmark img {
+    width: 40px;
+    height: 40px;
+  }
+
+  #mobile-nav-drawer {
+    position: fixed !important;
+    top: 64px !important;
+    left: 0;
+    right: 0;
+
+    z-index: 9998 !important;
+
+    background: rgba(3, 16, 10, 0.97) !important;
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border-bottom: 1px solid rgba(0, 255, 136, 0.25);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+
+  #mobile-nav-drawer a {
+    padding: 14px 16px;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+  }
+
+  #mobile-nav-drawer a:hover {
+    color: #00ff99 !important;
+    background: rgba(0, 255, 136, 0.08);
+  }
+}
+
+/* Anchor positioning */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+main section[id] {
+  scroll-margin-top: 85px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  header.acharya-glass-nav,
+  .acharya-nav-list a,
+  .acharya-theme-toggle {
+    transition: none !important;
+  }
+}
