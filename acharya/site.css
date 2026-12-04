@@ -854,3 +854,8 @@ main > section:first-of-type {
   0%, 100% { opacity: 0.45; }
   50% { opacity: 0.95; }
 }
+
+/* Keep homepage CAD workproof gallery concise (4 high-quality designs) */
+.acharya-workproof-grid .acharya-workproof-card:nth-child(n+5) {
+  display: none;
+}
