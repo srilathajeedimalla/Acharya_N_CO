@@ -727,6 +727,28 @@ footer {
   animation: acharya-hero-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
 }
 
+#hero-cta-row a[href*="wa.me"] {
+  background-color: #00FF88;
+  color: #061A14;
+  border-radius: 9999px;
+  font-weight: 600;
+}
+
+#hero-cta-row a[href*="wa.me"]:hover {
+  background-color: #00e67a;
+}
+
+#hero-cta-row a[href^="mailto:"] {
+  border-color: rgba(0, 255, 136, 0.55);
+  border-radius: 9999px;
+  color: #FFFFFF;
+}
+
+#hero-cta-row a[href^="mailto:"]:hover {
+  border-color: #00FF88;
+  background-color: rgba(0, 255, 136, 0.1);
+}
+
 #hero-drawing-wrap {
   max-width: 100%;
   width: 100% !important;
