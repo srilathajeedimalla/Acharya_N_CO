@@ -46,7 +46,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Acharya N Co | Precision Mechanical Design, CAD and DFAM">
   <meta name="twitter:description"
-    content="Precision mechanical engineering design consultancy in Hyderabad, India. Mechanical CAD design, product engineering and manufacturing support.">
+    content="Precision mechanical engineering design consultancy in Hyderabad, India. Parametric CAD, GD&amp;T, DFM/DFA, and DFAM.">
   <meta name="twitter:image" content="acharya/img/og.png">
   <meta name="twitter:image:width" content="1200">
   <meta name="twitter:image:height" content="630">
@@ -84,8 +84,8 @@
         class="relative flex-1 col-span-full flex h-16 w-full max-w-none items-center justify-between">
         <a aria-label="Acharya N Co homepage"
           class="acharya-wordmark rounded-[4px] py-1 focus-visible:outline-2 focus-visible:outline-brand" href="#top">
-          <img src="acharya/img/acharya-mark.jpg" alt="Acharya N Co emblem" class="h-8 w-auto rounded-[4px] object-contain">
-          <span class="acharya-wordmark-text"><span class="acharya-brand-a">A</span>CHARYA <span class="acharya-brand-n">N</span> CO</span>
+          <img src="acharya/img/logo.jpg" alt="Acharya N Co logo" class="h-8 w-auto rounded-[4px] object-contain">
+          <span class="acharya-wordmark-text">Acharya N Co</span>
         </a>
         <div class="absolute left-1/2 top-0 flex h-16 -translate-x-1/2 items-center">
           <ul class="acharya-nav-list list-none">
@@ -95,10 +95,12 @@
             </li>
             <li>
               <a class="relative z-10 flex h-16 items-center px-3 text-sm/4 font-medium text-text-main transition-colors hover:text-brand"
-                href="#disciplines">Services</a>
+                href="#disciplines">Disciplines</a>
             </li>
-            <li><a class="relative z-10 flex h-16 items-center px-3 text-sm/4 font-medium text-text-main transition-colors hover:text-brand" href="#jewellery">Jewellery</a></li>
-            
+            <li>
+              <a class="relative z-10 flex h-16 items-center px-3 text-sm/4 font-medium text-text-main transition-colors hover:text-brand"
+                href="#standards">Standards</a>
+            </li>
             <li>
               <a class="relative z-10 flex h-16 items-center px-3 text-sm/4 font-medium text-text-main transition-colors hover:text-brand"
                 href="#process">Process</a>
@@ -110,7 +112,18 @@
           </ul>
         </div>
         <div class="flex items-center gap-2">
-          
+          <button type="button" data-theme-toggle="" class="acharya-theme-toggle" aria-label="Switch to light theme"
+            aria-pressed="true" title="Toggle light/dark theme">
+            <svg data-icon-sun="" viewBox="0 0 20 20" fill="none" class="size-4" aria-hidden="true">
+              <path
+                d="M10 14.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4ZM10 2v2M10 16v2M3.5 3.5l1.4 1.4M15.1 15.1l1.4 1.4M2 10h2M16 10h2M3.5 16.5l1.4-1.4M15.1 4.9l1.4-1.4"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <svg data-icon-moon="" viewBox="0 0 20 20" fill="none" class="size-4" aria-hidden="true" hidden>
+              <path d="M16.5 11.8A6.5 6.5 0 0 1 8.2 3.5a6.5 6.5 0 1 0 8.3 8.3Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
           <a data-slot="button"
             class="group inline-flex shrink-0 cursor-pointer items-center justify-center gap-1 whitespace-nowrap rounded-[4px] font-medium text-sm/4 border border-border-sub bg-background-main text-text-main hover:bg-background-soft px-3.5 py-2 transition-[transform,color,background-color,border-color] active:scale-[0.97]"
             target="_blank" rel="noopener noreferrer" href="https://wa.me/919160512832">
@@ -137,10 +150,21 @@
           <path d="M12 2V6M12 18V22M2 12H6M18 12H22" stroke="var(--color-brand)" stroke-width="1.5"
             stroke-linecap="round" />
         </svg>
-        <span class="acharya-wordmark-text"><span class="acharya-brand-a">A</span>CHARYA <span class="acharya-brand-n">N</span> CO</span>
+        <span class="acharya-wordmark-text">Acharya N Co</span>
       </a>
       <div class="flex items-center gap-2">
-        
+        <button type="button" data-theme-toggle="" class="acharya-theme-toggle" aria-label="Switch to light theme"
+          aria-pressed="true">
+          <svg data-icon-sun="" viewBox="0 0 20 20" fill="none" class="size-4" aria-hidden="true">
+            <path
+              d="M10 14.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4ZM10 2v2M10 16v2M3.5 3.5l1.4 1.4M15.1 15.1l1.4 1.4M2 10h2M16 10h2M3.5 16.5l1.4-1.4M15.1 4.9l1.4-1.4"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <svg data-icon-moon="" viewBox="0 0 20 20" fill="none" class="size-4" aria-hidden="true" hidden>
+            <path d="M16.5 11.8A6.5 6.5 0 0 1 8.2 3.5a6.5 6.5 0 1 0 8.3 8.3Z" stroke="currentColor" stroke-width="1.5"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
         <button type="button" data-mobile-nav-trigger="" aria-expanded="false" aria-controls="mobile-nav-drawer"
           aria-label="Open menu"
           class="-mr-1.5 inline-flex items-center justify-center rounded-[4px] border border-border-sub bg-background-main p-2 text-text-main">
@@ -158,9 +182,9 @@
       <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft"
           href="#projects">Projects</a></li>
       <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft"
-          href="#disciplines">Services</a></li>
-      <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft" href="#jewellery">Jewellery Design</a></li>
-      
+          href="#disciplines">Disciplines</a></li>
+      <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft"
+          href="#standards">Standards</a></li>
       <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft"
           href="#process">Process</a></li>
       <li><a class="block rounded px-2 py-3 text-base font-medium text-text-main hover:bg-background-soft"
@@ -175,37 +199,210 @@
   </nav>
 
   <main class="overflow-x-clip">
-    <!-- Section 1: Precision engineering hero -->
-    <section class="acharya-hero relative overflow-hidden" data-hero-anim>
-      <div class="acharya-hero-grid" aria-hidden="true"></div>
-      <div class="grid-layout acharya-hero-layout">
-        <div class="acharya-hero-copy">
-          <span class="acharya-eyebrow"><span class="acharya-pulse"></span> PRECISION ENGINEERING · HYDERABAD</span>
-          <h1>Every component has a <span>purpose.</span></h1>
-          <p>Precision CAD design, product engineering and manufacturing-ready solutions for ambitious ideas.</p>
-          <div class="acharya-hero-actions">
-            <a class="acharya-button acharya-button-primary" href="https://wa.me/919160512832" target="_blank" rel="noopener noreferrer">Start on WhatsApp <span>↗</span></a>
-            <a class="acharya-button acharya-button-outline" href="mailto:kacharya1903@gmail.com">Email your brief</a>
+    <!-- Section 1: Hero -->
+    <section class="relative overflow-x-clip bg-background-main">
+      <canvas id="hero-dither-canvas" aria-hidden="true"
+        class="pointer-events-none absolute inset-y-0 left-1/2 z-0 w-full max-w-[1920px] -translate-x-1/2"></canvas>
+      <div class="relative z-10 grid-layout items-start gap-y-8 pt-6 lg:gap-y-0 lg:pb-0 lg:pt-20">
+        <div class="col-span-full flex flex-col gap-4 lg:col-start-1 lg:col-end-9 lg:row-start-1">
+          <a id="hero-badge"
+            class="group inline-flex w-fit items-center gap-1.5 rounded-[2px] border border-border-sub bg-background-main py-1 pl-2.5 pr-1 outline-offset-2 transition-colors duration-100 hover:bg-background-soft"
+            href="#standards">
+            <span class="text-xs/4 font-medium tracking-[0.02em] text-text-soft">Tolerance</span>
+            <span class="inline-flex items-center gap-1 rounded-[2px] bg-[rgba(31,167,122,0.08)] py-1 pl-2 pr-1">
+              <span class="font-paper text-xs/4 font-medium tracking-[0.02em] text-brand">
+                <span class="inline-flex h-[1em] items-center leading-[1em] tabular-nums">
+                  <span class="sr-only">plus or minus 0.005 millimetres</span>
+                  <span aria-hidden="true" class="contents">
+                    <span class="mr-0.5">±</span>
+                    <span class="relative inline-flex h-[1em] overflow-hidden leading-[1em]">
+                      <span data-tolerance-reel="" data-target-digit="0" class="acharya-odometer-reel flex flex-col"
+                        style="transform:translateY(0em) translateZ(0)">
+                        <span data-digit="0"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="1"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="2"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="3"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="4"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="5"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="6"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="7"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="8"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="9"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                      </span>
+                    </span>
+                    <span class="opacity-50">.</span>
+                    <span class="relative inline-flex h-[1em] overflow-hidden leading-[1em]">
+                      <span data-tolerance-reel="" data-target-digit="0" class="acharya-odometer-reel flex flex-col"
+                        style="transform:translateY(0em) translateZ(0)">
+                        <span data-digit="0"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="1"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="2"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="3"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="4"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="5"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="6"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="7"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="8"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="9"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                      </span>
+                    </span>
+                    <span class="relative inline-flex h-[1em] overflow-hidden leading-[1em]">
+                      <span data-tolerance-reel="" data-target-digit="0" class="acharya-odometer-reel flex flex-col"
+                        style="transform:translateY(0em) translateZ(0)">
+                        <span data-digit="0"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="1"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="2"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="3"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="4"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="5"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="6"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="7"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="8"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="9"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                      </span>
+                    </span>
+                    <span class="relative inline-flex h-[1em] overflow-hidden leading-[1em]">
+                      <span data-tolerance-reel="" data-target-digit="5" class="acharya-odometer-reel flex flex-col"
+                        style="transform:translateY(-5em) translateZ(0)">
+                        <span data-digit="0"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="1"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="2"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="3"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="4"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="5"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="6"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="7"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="8"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                        <span data-digit="9"
+                          class="flex h-[1em] shrink-0 items-center justify-center leading-[1em] before:content-[attr(data-digit)]"></span>
+                      </span>
+                    </span>
+                    <span class="ml-1">mm</span>
+                  </span>
+                </span>
+              </span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="size-4 text-brand">
+                <path d="M7 4.5L10.5 8 7 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+          <h1 id="hero-h1"
+            class="font-serif text-[2.75rem]/[3rem] font-semibold tracking-[-0.02em] text-text-main lg:text-[3.75rem]/[4rem]">
+            Every component has a<br><span style="color:#00FF88;">purpose.</span>
+          </h1>
+          <p id="hero-subhead" class="text-lg/6 text-text-sub">
+            Precision CAD for <span class="font-medium text-text-main">manufacturers</span>, <span
+              class="font-medium text-text-main">startups</span>, and <span class="font-medium text-text-main">hardware
+              teams</span>, where every tolerance matters.
+          </p>
+        </div>
+        <div id="hero-cta-row"
+          class="col-span-full flex w-fit max-w-full flex-col gap-2 lg:col-start-1 lg:col-end-10 lg:row-start-2 lg:mt-8">
+          <div class="flex flex-wrap items-start gap-2">
+            <a data-slot="button"
+              class="group inline-flex shrink-0 cursor-pointer items-center justify-center gap-1 whitespace-nowrap rounded-[4px] border border-transparent pl-4 pr-3 font-medium text-sm/4 bg-background-invert text-text-invert hover:bg-background-invert/90 py-3 transition-colors"
+              target="_blank" rel="noopener noreferrer" href="https://wa.me/919160512832">
+              Start on WhatsApp
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                class="size-4 opacity-70 transition-transform duration-150 group-hover:translate-x-0.5">
+                <path d="M7 4.5L10.5 8 7 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[4px] border border-border-sub bg-background-main py-3 px-4 text-sm/4 font-medium text-text-main transition-colors duration-100 hover:bg-background-soft"
+              href="mailto:kacharya1903@gmail.com">
+              Email your brief
+            </a>
           </div>
-          <a class="acharya-project-link" href="#projects"><strong>04</strong> Explore featured projects <span>→</span></a>
-          <div class="acharya-hero-services">
-            <div><b>⌘</b><span>CAD Design<br>&amp; Engineering</span></div>
-            <div><b>▥</b><span>Manufacturing<br>Solutions</span></div>
-            <div><b>◇</b><span>Quality<br>Assurance</span></div>
-            <div><b>◎</b><span>Industrial<br>Expertise</span></div>
+          <div class="relative z-20 flex w-full mt-5">
+            <a class="group inline-flex w-fit items-center gap-2 rounded-[4px] text-sm/4 font-medium text-text-main hover:text-brand transition-colors"
+              href="#projects">
+              <span class="font-paper text-xs text-brand">09</span>
+              View projects
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                class="size-4 transition-transform duration-150 group-hover:translate-x-0.5">
+                <path d="M7 4.5L10.5 8 7 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="mt-8 grid grid-cols-2 gap-4 pt-6 sm:grid-cols-4 sm:gap-0">
+            <div class="flex flex-col gap-2 sm:pr-5">
+              <svg viewBox="0 0 24 24" fill="none" class="size-5 text-[#00FF88]" aria-hidden="true">
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6" />
+                <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"
+                  stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="text-xs font-medium text-text-main">CAD Design<br>&amp; Engineering</span>
+            </div>
+            <div class="flex flex-col gap-2 sm:border-l sm:border-white/15 sm:px-5">
+              <svg viewBox="0 0 24 24" fill="none" class="size-5 text-[#00FF88]" aria-hidden="true">
+                <path d="M3 20h18M5 20V9l5 3V9l5 3V6h4v14" stroke="currentColor" stroke-width="1.6"
+                  stroke-linejoin="round" />
+              </svg>
+              <span class="text-xs font-medium text-text-main">Manufacturing<br>Solutions</span>
+            </div>
+            <div class="flex flex-col gap-2 sm:border-l sm:border-white/15 sm:px-5">
+              <svg viewBox="0 0 24 24" fill="none" class="size-5 text-[#00FF88]" aria-hidden="true">
+                <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.6"
+                  stroke-linejoin="round" />
+                <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span class="text-xs font-medium text-text-main">Quality<br>Assurance</span>
+            </div>
+            <div class="flex flex-col gap-2 sm:border-l sm:border-white/15 sm:pl-5">
+              <svg viewBox="0 0 24 24" fill="none" class="size-5 text-[#00FF88]" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" stroke="currentColor" stroke-width="1.4" />
+                <path d="M3 12h18" stroke="currentColor" stroke-width="1.4" />
+              </svg>
+              <span class="text-xs font-medium text-text-main">Industrial<br>Expertise</span>
+            </div>
           </div>
         </div>
-        <div class="acharya-hero-visual" aria-label="Technical gear CAD illustration">
-          <div class="acharya-orbit acharya-orbit-one"></div>
-          <div class="acharya-orbit acharya-orbit-two"></div>
-          <div class="acharya-gear-glow"></div>
-          <img src="acharya/img/hero-gear.png" alt="Precision mechanical gear CAD model" fetchpriority="high">
-          <div class="acharya-drawing-label label-top">Ø120.0 <span>DESIGN SPEC</span></div>
-          <div class="acharya-drawing-label label-side">±0.005 mm <span>PRECISION TOLERANCE</span></div>
-          <div class="acharya-visual-caption">DESIGN <i>·</i> ENGINEER <i>·</i> DELIVER</div>
-        </div>
+
       </div>
-      <div class="acharya-hero-bottom-line" aria-hidden="true"></div>
     </section>
 
     <!-- Section 2: CAD Ecosystem Chips & Verified Metrics -->
@@ -310,6 +507,27 @@
                   <h3 class="text-lg/6 font-medium text-text-main">Mechanical Part Design</h3>
                   <p class="text-sm/5 text-text-sub max-w-xl">Individual mechanical components engineered to exacting
                     functional parameters, stress limits, and 5-axis CNC, casting, or forging load paths.</p>
+                </div>
+              </article>
+            </div>
+            <!-- Card 2 -->
+            <div class="group relative isolate w-full sm:col-span-1">
+              <article
+                class="relative flex h-full min-h-[340px] flex-col justify-between overflow-hidden rounded-xl border border-border-sub bg-[#f9f6f3] p-8 dark:bg-[#0f0f12]">
+                <div class="acharya-card-graphic" aria-hidden="true">
+                  <svg viewBox="0 0 260 170" fill="none">
+                    <path d="M60 118 L130 144 L200 118 V58 L130 32 L60 58 Z" stroke="var(--color-text-main)"
+                      stroke-width="1.7" fill="var(--color-brand)" fill-opacity="0.06" />
+                    <path d="M60 58 L130 84 L200 58 M130 84 V144" stroke="var(--color-brand)" stroke-width="1.4" />
+                    <text x="20" y="22" font-family="monospace" font-size="11" fill="var(--color-brand)">02 · PARAMETRIC
+                      TREE</text>
+                  </svg>
+                </div>
+                <div class="relative z-10 flex flex-col gap-2 pt-6">
+                  <span class="font-paper text-xs text-brand">02 · DISCIPLINE</span>
+                  <h3 class="text-lg/6 font-medium text-text-main">3D CAD Modelling</h3>
+                  <p class="text-sm/5 text-text-sub">Feature-based parametric solids and curvature-continuous surfacing
+                    with editable .prt / .sldprt feature trees and STEP AP242 exports.</p>
                 </div>
               </article>
             </div>
@@ -686,7 +904,127 @@
       <div aria-hidden="true" class="grid-layout relative pb-24 lg:pb-32" data-rail="all"></div>
     </section>
 
-    <!-- Standards detail removed from the homepage as requested. -->\n\n    <!-- Section 6: More from the Archive (5 Cards with Local SVG Technical Illustrations) -->
+    <!-- Section 5: Built to Tolerance (Standards & Benchmarks) -->
+    <section id="standards">
+      <div class="bg-background-main">
+        <div class="grid-layout relative py-8 lg:py-10" data-rail="all">
+          <span aria-hidden="true"
+            class="absolute left-0 top-12 block h-6 w-[2px] -translate-y-1/2 bg-brand-base lg:top-15"></span>
+          <header
+            class="col-span-full flex flex-col gap-10 px-7 md:flex-row md:items-end md:justify-between md:gap-6 lg:col-start-2 lg:col-end-24 lg:px-0">
+            <div class="flex max-w-[41.5rem] flex-col gap-7 md:self-start">
+              <h2
+                class="text-balance text-[1.75rem]/8 font-medium tracking-[-0.72px] text-foreground-primary lg:text-[2.25rem]/[2.5rem]">
+                Built to tolerance.
+                <span class="block text-foreground-tertiary">
+                  Every dimension, datum frame, and bend table verified before shop release.
+                </span>
+              </h2>
+            </div>
+            <div class="shrink-0 md:pb-1">
+              <a data-slot="button"
+                class="group inline-flex shrink-0 cursor-pointer items-center justify-center gap-1 whitespace-nowrap rounded-[4px] border border-transparent pl-4 pr-3 font-medium text-sm/4 bg-background-invert text-text-invert hover:bg-background-invert/90 py-3"
+                href="#deliverables">
+                What you receive
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                  class="size-4 opacity-70 transition-transform duration-150 group-hover:translate-x-0.5">
+                  <path d="M7 4.5L10.5 8 7 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </header>
+        </div>
+      </div>
+      <div class="grid-layout relative" data-rail="all">
+        <div class="relative col-span-full p-0">
+          <div class="acharya-blueprint-bg border-t border-border-line px-7 py-6 lg:px-10">
+            <div class="flex flex-wrap items-center justify-between gap-4 font-paper text-xs text-text-sub">
+              <span>THIRD ANGLE PROJECTION · ISO 5456-2</span>
+              <span>GD&amp;T: FORM · ORIENTATION · LOCATION · PROFILE · RUNOUT</span>
+              <span class="text-brand">STANDARDS-COMPLIANT DRAFTING (NOT ISO 9001 COMPANY CERTIFICATION)</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 gap-px bg-border-line md:grid-cols-2 lg:grid-cols-3">
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">01 · GD&amp;T</span>
+              <h3 class="text-lg font-medium text-foreground-primary">ASME Y14.5</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">What it
+                  means:</strong> Dimensioning and tolerancing language defining datum reference frames, geometric
+                zones, and material condition modifiers.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Where it is
+                  used:</strong> Precision CNC parts, mating housings, and assembly interfaces.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Customer
+                  benefit:</strong> Eliminates drawing ambiguity so machinists and inspectors interpret functional fits
+                identically.</p>
+            </div>
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">02 · GPS</span>
+              <h3 class="text-lg font-medium text-foreground-primary">ISO 1101</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">What it
+                  means:</strong> Geometrical Product Specifications governing form, orientation, location, profile, and
+                runout tolerances.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Where it is
+                  used:</strong> International manufacturing drawings, shafts, bearing seats, and optical/sensor mounts.
+              </p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Customer
+                  benefit:</strong> Ensures global supplier compatibility and predictable part interchangeability.</p>
+            </div>
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">03 · GENERAL TOLERANCES</span>
+              <h3 class="text-lg font-medium text-foreground-primary">ISO 2768 (mK / fH)</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">What it
+                  means:</strong> Standardized default linear, angular, and geometrical tolerances for features without
+                individual callouts.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Where it is
+                  used:</strong> Non-critical brackets, enclosures, and general machined/fabricated structures.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Customer
+                  benefit:</strong> Keeps drawings clean and avoids over-tolerancing non-functional features, reducing
+                machining cost.</p>
+            </div>
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">04 · PROJECTION</span>
+              <h3 class="text-lg font-medium text-foreground-primary">ISO 5456-2</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">What it
+                  means:</strong> Defines orthographic projection rules (First-Angle and Third-Angle projection) for 2D
+                technical drawings.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Where it is
+                  used:</strong> All 2D fabrication prints, assembly drawings, and inspection sheets.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Customer
+                  benefit:</strong> Prevents mirrored-part fabrication errors across domestic and international machine
+                shops.</p>
+            </div>
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">05 · SHEET METAL</span>
+              <h3 class="text-lg font-medium text-foreground-primary">DIN 6935</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">What it
+                  means:</strong> Cold-bending calculation standard for bend allowances, neutral axis shift, and
+                flat-pattern development.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Where it is
+                  used:</strong> Laser-cut and press-brake formed enclosures, chassis, and brackets.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Customer
+                  benefit:</strong> Improves first-article bend accuracy. Note: <strong
+                  class="text-foreground-primary">K-factor 0.44</strong> is used as a nominal baseline and requires
+                validation against actual material grade and press-brake tooling.</p>
+            </div>
+            <div class="bg-background-main p-6 flex flex-col gap-3">
+              <span class="font-paper text-xs text-brand">06 · CRITICAL FEATURES</span>
+              <h3 class="text-lg font-medium text-foreground-primary tabular-nums">±0.005 mm (Specified Only)</h3>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Scope:</strong> Tight
+                tolerances down to ±0.005 mm are applied <strong class="text-foreground-primary">only to specified
+                  critical mating interfaces</strong> (e.g., bearing bores, precision rails) where functionally
+                required.</p>
+              <p class="text-sm text-foreground-secondary"><strong class="text-foreground-primary">Disclaimer:</strong>
+                Following ASME, ISO, and DIN drawing standards reflects drafting practice and does not imply
+                company-level ISO 9001 certification.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div aria-hidden="true" class="grid-layout relative pb-24 lg:pb-32" data-rail="all"></div>
+    </section>
+
+    <!-- Section 6: More from the Archive (5 Cards with Local SVG Technical Illustrations) -->
     <section id="archive">
       <div class="bg-background-main">
         <div class="grid-layout relative py-8 lg:py-10" data-rail="all" data-line="bleed">
@@ -1129,7 +1467,7 @@
                   <div class="flex min-w-0 flex-col">
                     <figcaption class="truncate text-sm/5 font-medium text-foreground-primary">GD&amp;T Discipline
                     </figcaption>
-                    <span class="truncate text-xs/4 text-foreground-secondary">Acharya N Co · Engineering Design
+                    <span class="truncate text-xs/4 text-foreground-secondary">Acharya N Co · ASME Y14.5 / ISO
                       1101</span>
                   </div>
                 </div>
@@ -1282,7 +1620,7 @@
             <article class="group flex h-full flex-col rounded-xl">
               <div class="relative aspect-[341/324] w-full overflow-hidden rounded-xl border border-border-sub">
                 <img
-                  alt="2D manufacturing drawing deliverable specification: PDF, 1:1 DXF flat patterns, dimensional controls, and structured BOM"
+                  alt="2D manufacturing drawing deliverable specification: PDF, 1:1 DXF flat patterns, ASME Y14.5 GD&amp;T, and structured BOM"
                   loading="lazy"
                   class="size-full select-none object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   src="acharya/img/deliverable-drawings.svg">
@@ -1292,10 +1630,10 @@
                   <span
                     class="inline-flex items-center rounded-[4px] bg-background-soft px-2 py-1 text-xs/4 font-medium text-text-main font-paper">03
                     · DRAWINGS</span>
-                  <span class="text-sm/5 text-text-sub">Manufacturing Drawings + BOM</span>
+                  <span class="text-sm/5 text-text-sub">ASME Y14.5 + BOM</span>
                 </div>
                 <p class="text-pretty text-base/6 font-medium text-text-main">
-                  2D manufacturing drawings in PDF and DXF with clear dimensional annotations plus structured BOM
+                  2D manufacturing drawings in PDF and DXF with full ASME Y14.5 GD&amp;T annotations plus structured BOM
                 </p>
               </div>
             </article>
@@ -1418,22 +1756,6 @@
       </div>
     </section>
 
-    <!-- Jewellery Design: selected portfolio -->
-    <section id="jewellery" class="acharya-jewellery-section">
-      <div class="grid-layout">
-        <div class="col-span-full acharya-section-heading">
-          <span class="acharya-eyebrow">ADDITIONAL DESIGN SERVICE</span>
-          <h2>Jewellery <span>Design</span></h2>
-          <p>Thoughtful form, proportion and detailing — from early concept to production-ready models.</p>
-        </div>
-        <div class="col-span-full acharya-jewellery-feature">
-          <img src="acharya/img/jewellery-ring-reference.jpg" alt="Jewellery ring concept shown as a technical wireframe reference" loading="lazy">
-          <div><span class="acharya-eyebrow">NEW SERVICE</span><h3>From concept to precise 3D form.</h3><p>Jewellery concept development, ring and ornament modelling, detailed geometry and production-ready CAD support.</p></div>
-        </div>
-        <div class="col-span-full"><a class="acharya-text-link" href="#contact">Discuss a jewellery design brief →</a></div>
-      </div>
-    </section>
-
     <!-- Section 10: FAQ (8 Verified Items) -->
     <section id="faq" class="grid-layout relative" data-rail="all">
       <div class="col-span-full px-6 py-16 sm:px-10 lg:py-20">
@@ -1490,7 +1812,7 @@
                 <div class="flex flex-col gap-3 px-0 pb-5 text-base/7 text-foreground-secondary">
                   <p>Packages include 100% parametric CAD source files (Creo .prt / .asm and SolidWorks .sldprt /
                     .sldasm), neutral exchange formats (STEP AP242, Parasolid .x_t, IGES), additive meshes (high-density
-                    binary STL, 3MF), 2D manufacturing drawings (PDF/DXF with clear dimensional controls), and structured Bills
+                    binary STL, 3MF), 2D manufacturing drawings (PDF/DXF with ASME Y14.5 GD&amp;T), and structured Bills
                     of Materials (BOM).</p>
                 </div>
               </div>
@@ -1529,7 +1851,7 @@
                 <button type="button" aria-controls="faq-panel-4" aria-expanded="false" data-state="closed"
                   id="faq-trigger-4" data-slot="accordion-trigger"
                   class="cursor-pointer flex flex-1 items-start justify-between text-left gap-6 px-0 py-5 text-base/6 font-normal text-foreground-primary">
-                  Can you work to specific project tolerances?
+                  What tolerance capabilities and drafting standards are enforced?
                   <svg viewBox="0 0 18 18" fill="none"
                     class="select-none pointer-events-none size-3.5 shrink-0 translate-y-1 text-foreground-muted"
                     aria-hidden="true">
@@ -1541,7 +1863,9 @@
               <div data-state="closed" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4"
                 data-slot="accordion-content" hidden>
                 <div class="flex flex-col gap-3 px-0 pb-5 text-base/7 text-foreground-secondary">
-                  <p>Yes. Critical dimensions and fits are defined around your functional requirements, manufacturing process and inspection needs.</p>
+                  <p>Drawings enforce ASME Y14.5 / ISO 1101 GD&amp;T controls (form, orientation, location, profile, and
+                    runout), ISO 2768-mK / ISO 2768-fH general tolerances down to ±0.005 mm on critical mating
+                    interfaces, and ISO 5456-2 First &amp; Third Angle projections.</p>
                 </div>
               </div>
             </div>
@@ -1587,8 +1911,8 @@
     <div id="footer-links-band" class="relative isolate grid-layout px-4 pb-18 lg:px-0 lg:pb-16">
       <div class="col-span-full mb-10 flex flex-col gap-6 lg:col-span-6 lg:mb-0">
         <a aria-label="Acharya N Co homepage" class="acharya-wordmark w-fit" href="#top">
-          <img src="acharya/img/acharya-mark.jpg" alt="Acharya N Co emblem" class="h-8 w-auto rounded-[4px] object-contain">
-          <span class="acharya-wordmark-text"><span class="acharya-brand-a">A</span>CHARYA <span class="acharya-brand-n">N</span> CO</span>
+          <img src="acharya/img/logo.jpg" alt="Acharya N Co logo" class="h-8 w-auto rounded-[4px] object-contain">
+          <span class="acharya-wordmark-text">Acharya N Co</span>
         </a>
         <p class="text-sm/5 text-text-sub max-w-xs">
           Precision mechanical engineering design consultancy led by K. Acharya (CSWP · Creo Parametric Specialist).
@@ -1634,7 +1958,19 @@
                 href="#disciplines">DFAM &amp; Optimization</a></li>
           </ul>
         </div>
-        
+        <div class="flex flex-col gap-6">
+          <h3 class="text-sm/5 font-normal text-neutral-400">Standards</h3>
+          <ul class="flex flex-col gap-4 list-none p-0">
+            <li><a class="acharya-footer-link text-sm/4 font-medium text-text-main hover:text-brand"
+                href="#standards">ASME Y14.5 / ISO 1101</a></li>
+            <li><a class="acharya-footer-link text-sm/4 font-medium text-text-main hover:text-brand"
+                href="#standards">ISO 2768-mK / fH</a></li>
+            <li><a class="acharya-footer-link text-sm/4 font-medium text-text-main hover:text-brand"
+                href="#standards">ISO 5456-2 Projection</a></li>
+            <li><a class="acharya-footer-link text-sm/4 font-medium text-text-main hover:text-brand"
+                href="#standards">DIN 6935 K-factor 0.44</a></li>
+          </ul>
+        </div>
         <div class="flex flex-col gap-6">
           <h3 class="text-sm/5 font-normal text-neutral-400">Contact</h3>
           <ul class="flex flex-col gap-4 list-none p-0">
@@ -1650,6 +1986,32 @@
 
       <div class="col-span-full mt-10 border-t border-border-line lg:mt-16"></div>
       <div class="col-span-full mt-8 flex flex-wrap items-center justify-between gap-4">
+        <div role="radiogroup" aria-label="Theme switcher" class="flex items-center gap-2">
+          <button type="button" role="radio" aria-checked="false" aria-label="Light"
+            class="group flex size-7 cursor-pointer items-center justify-center rounded border border-transparent transition-colors">
+            <svg viewBox="0 0 20 20" fill="none" class="shrink-0 size-4 text-neutral-500 group-hover:text-text-main"
+              aria-hidden="true">
+              <path
+                d="M10 14.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4ZM10 2v2M10 16v2M3.5 3.5l1.4 1.4M15.1 15.1l1.4 1.4M2 10h2M16 10h2M3.5 16.5l1.4-1.4M15.1 4.9l1.4-1.4"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </button>
+          <button type="button" role="radio" aria-checked="true" aria-label="Dark"
+            class="group flex size-7 cursor-pointer items-center justify-center rounded border border-brand-base bg-background-soft transition-colors">
+            <svg viewBox="0 0 20 20" fill="none" class="shrink-0 size-4 text-text-main" aria-hidden="true">
+              <path d="M16.5 11.8A6.5 6.5 0 0 1 8.2 3.5a6.5 6.5 0 1 0 8.3 8.3Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" role="radio" aria-checked="false" aria-label="System"
+            class="group flex size-7 cursor-pointer items-center justify-center rounded border border-transparent transition-colors">
+            <svg viewBox="0 0 20 20" fill="none" class="shrink-0 size-4 text-neutral-500 group-hover:text-text-main"
+              aria-hidden="true">
+              <rect x="2.5" y="3.5" width="15" height="10.5" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+              <path d="M7 17h6M10 14v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
         <p class="text-xs/5 text-text-sub">
           Acharya N Co (formerly AP Labs) · Hyderabad, Telangana, India
         </p>

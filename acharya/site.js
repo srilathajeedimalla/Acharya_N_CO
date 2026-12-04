@@ -1,22 +1,30 @@
 (() => {
-  // Mobile navigation drawer
-  const mobileTrigger = document.querySelector('[data-mobile-nav-trigger]');
-  const mobileDrawer = document.getElementById('mobile-nav-drawer');
-  if (mobileTrigger && mobileDrawer) {
-    mobileTrigger.addEventListener('click', () => {
-      const isOpen = mobileTrigger.getAttribute('aria-expanded') === 'true';
-      mobileTrigger.setAttribute('aria-expanded', String(!isOpen));
-      mobileTrigger.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
-      mobileDrawer.hidden = isOpen;
-    });
-    mobileDrawer.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileDrawer.hidden = true;
-        mobileTrigger.setAttribute('aria-expanded', 'false');
-        mobileTrigger.setAttribute('aria-label', 'Open menu');
-      });
+  const root = document.documentElement;
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
+
+  function applyTheme(isDark) {
+    root.classList.toggle('dark', isDark);
+    root.style.colorScheme = isDark ? 'dark' : 'light';
+    toggles.forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(isDark));
+      btn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      const sun = btn.querySelector('[data-icon-sun]');
+      const moon = btn.querySelector('[data-icon-moon]');
+      if (sun) sun.hidden = !isDark;
+      if (moon) moon.hidden = isDark;
     });
   }
+
+  const saved = localStorage.getItem('acharya-theme');
+  applyTheme(saved ? saved === 'dark' : true);
+
+  toggles.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nextDark = !root.classList.contains('dark');
+      localStorage.setItem('acharya-theme', nextDark ? 'dark' : 'light');
+      applyTheme(nextDark);
+    });
+  });
 
   // FAQ Accordion
   const triggers = document.querySelectorAll('[data-slot="accordion-trigger"]');
