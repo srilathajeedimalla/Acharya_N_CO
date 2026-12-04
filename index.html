@@ -401,153 +401,50 @@
             </div>
             <div
               class="absolute inset-0 overflow-hidden rounded-t-[2.22cqw] border-l border-r border-t border-[rgba(31,167,122,0.18)] bg-background-main">
-              <svg id="hero-plummer-svg" aria-hidden="true" viewBox="0 0 1080 656" fill="none"
-                class="acharya-plummer-svg">
+              <svg id="hero-gear-svg" aria-hidden="true" viewBox="0 0 800 560" fill="none" class="w-full h-full">
                 <defs>
-                  <pattern id="plummer-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-                    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="var(--color-border-line)" stroke-width="0.8" />
-                  </pattern>
+                  <radialGradient id="gearGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#00FF88" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+                  </radialGradient>
                 </defs>
-                <rect width="1080" height="656" fill="url(#plummer-grid)" />
-                <!-- Outer Sheet Frame -->
-                <rect class="draw-outline draw-outline-thin" x="28" y="24" width="1024" height="608" rx="6" />
-                <line class="draw-outline draw-outline-thin" x1="28" y1="58" x2="1052" y2="58" />
-
-                <!-- Header Metadata -->
-                <g class="draw-gdt" font-family="var(--font-paper-mono), monospace" font-size="11"
-                  fill="var(--color-text-sub)">
-                  <text x="48" y="45">DWG: ANC-PB-05 · SPLIT PLUMMER BLOCK</text>
-                  <text x="390" y="45">PROJECTION: ISO 5456-2</text>
-                  <text x="640" y="45">HOUSING: GG-25 · BUSHING: SAE 660</text>
-                  <text x="952" y="45" fill="var(--color-brand)">SCALE 1:1</text>
+                <circle cx="400" cy="270" r="210" fill="url(#gearGlow)"/>
+                <g class="acharya-gear-spin-slow" opacity="0.22" stroke="#00FF88" stroke-width="1.2">
+                  <circle cx="660" cy="105" r="56"/>
+                  <circle cx="660" cy="105" r="38"/>
+                  <circle cx="660" cy="105" r="16"/>
                 </g>
-
-                <!-- FRONT VIEW (Top-Left/Center): Split Plummer Block Elevation -->
-                <g transform="translate(90, 96)">
-                  <!-- Base Plate & Pedestal Body -->
-                  <path class="draw-outline"
-                    d="M 30 220 L 30 182 L 118 182 L 138 118 L 166 118 L 166 108 L 354 108 L 354 118 L 382 118 L 402 182 L 490 182 L 490 220 Z" />
-                  <!-- Upper Split Cap & Parting Line -->
-                  <path class="draw-outline" d="M 166 108 L 166 76 L 194 42 L 326 42 L 354 76 L 354 108" />
-                  <line class="draw-outline draw-outline-thin" x1="158" y1="108" x2="362" y2="108" />
-                  <!-- M10x1 Central Lubrication Boss -->
-                  <path class="draw-outline" d="M 244 42 L 244 26 L 276 26 L 276 42" />
-                  <path class="draw-outline draw-outline-thin" d="M 254 26 L 254 58 L 266 58 L 266 26" />
-                  <!-- Split Bronze Bushing & Ø50.00 H7 Shaft Bore -->
-                  <circle class="draw-outline" cx="260" cy="108" r="46" />
-                  <circle class="draw-outline" cx="260" cy="108" r="30" />
-                  <!-- Grade 8.8 Hex Clamping Cap Bolts (Left & Right) -->
-                  <rect class="draw-outline" x="178" y="24" width="26" height="16" rx="2" />
-                  <line class="draw-outline draw-outline-thin" x1="191" y1="40" x2="191" y2="165" />
-                  <rect class="draw-outline" x="316" y="24" width="26" height="16" rx="2" />
-                  <line class="draw-outline draw-outline-thin" x1="329" y1="40" x2="329" y2="165" />
-                  <!-- Foundation Bolt Pockets -->
-                  <path class="draw-outline draw-outline-thin"
-                    d="M 56 182 V 220 M 88 182 V 220 M 432 182 V 220 M 464 182 V 220" />
-
-                  <!-- Centerlines (Phase 2: 0.6s) -->
-                  <line class="draw-centerline" x1="10" y1="108" x2="510" y2="108" />
-                  <line class="draw-centerline" x1="260" y1="8" x2="260" y2="236" />
-                  <line class="draw-centerline" x1="191" y1="14" x2="191" y2="174" />
-                  <line class="draw-centerline" x1="329" y1="14" x2="329" y2="174" />
-                  <line class="draw-centerline" x1="72" y1="170" x2="72" y2="232" />
-                  <line class="draw-centerline" x1="448" y1="170" x2="448" y2="232" />
-
-                  <!-- Dimension Lines & Leaders (Phase 3: 0.8s) -->
-                  <!-- Overall Base Width -->
-                  <line class="draw-dimension" x1="30" y1="226" x2="30" y2="256" />
-                  <line class="draw-dimension" x1="490" y1="226" x2="490" y2="256" />
-                  <path class="draw-dimension"
-                    d="M 30 248 L 490 248 M 30 248 L 39 244 M 30 248 L 39 252 M 490 248 L 481 244 M 490 248 L 481 252" />
-                  <!-- Ø50.00 H7 Bore Leader -->
-                  <path class="draw-dimension" d="M 282 88 L 368 12 L 488 12" />
-                  <path class="draw-dimension" d="M 282 88 L 291 84 M 282 88 L 287 79" />
-                  <!-- M10x1 Port Leader -->
-                  <path class="draw-dimension" d="M 260 26 L 200 -10 L 82 -10" />
-                  <!-- Grade 8.8 Bolt Leader -->
-                  <path class="draw-dimension" d="M 342 30 L 392 46 L 496 46" />
-
-                  <!-- GD&T Labels & Datum Pulse (Phase 4: 0.6s) -->
-                  <g class="draw-gdt" font-family="var(--font-paper-mono), monospace" font-size="11">
-                    <text x="374" y="6" fill="var(--color-brand)">Ø50.00 H7 BORE</text>
-                    <text x="82" y="-16" fill="var(--color-text-main)">M10x1 GREASE PORT</text>
-                    <text x="396" y="40" fill="var(--color-text-main)">GRADE 8.8 CAP SCREWS</text>
-                    <text x="208" y="242" fill="var(--color-text-sub)">FRONT ELEVATION</text>
-                    <!-- GD&T Feature Control Frame -->
-                    <rect x="372" y="128" width="166" height="24" fill="var(--color-background-main)"
-                      stroke="var(--color-text-main)" stroke-width="1.2" />
-                    <line x1="400" y1="128" x2="400" y2="152" stroke="var(--color-text-main)" stroke-width="1" />
-                    <line x1="496" y1="128" x2="496" y2="152" stroke="var(--color-text-main)" stroke-width="1" />
-                    <line x1="518" y1="128" x2="518" y2="152" stroke="var(--color-text-main)" stroke-width="1" />
-                    <circle cx="386" cy="140" r="5" stroke="var(--color-brand)" stroke-width="1.2" />
-                    <circle cx="386" cy="140" r="2" fill="var(--color-brand)" />
-                    <text x="408" y="144" fill="var(--color-text-main)">Ø 0.02 M</text>
-                    <text x="503" y="144" fill="var(--color-brand)">A</text>
-                    <text x="525" y="144" fill="var(--color-text-sub)">B</text>
-                  </g>
-
-                  <!-- Breathing Datum Marker (Phase 5: 4s pulse) -->
-                  <g class="draw-gdt draw-datum-pulse">
-                    <circle cx="260" cy="108" r="10" stroke="var(--color-brand)" stroke-width="1.5"
-                      fill="var(--color-brand)" fill-opacity="0.14" />
-                    <rect x="248" y="154" width="24" height="20" fill="var(--color-background-main)"
-                      stroke="var(--color-brand)" stroke-width="1.4" />
-                    <text x="256" y="168" font-family="var(--font-paper-mono), monospace" font-size="11"
-                      fill="var(--color-brand)">A</text>
-                  </g>
+                <g class="acharya-gear-pulse" stroke="#00FF88" stroke-width="1.2">
+                  <ellipse cx="400" cy="465" rx="190" ry="28" stroke-opacity="0.45"/>
+                  <ellipse cx="400" cy="465" rx="135" ry="18" stroke-opacity="0.7"/>
                 </g>
-
-                <!-- TOP PLAN VIEW (Lower Left): Mounting Base, Foundation Slots & Cap -->
-                <g transform="translate(90, 398)">
-                  <!-- Base Footprint -->
-                  <rect class="draw-outline" x="30" y="24" width="460" height="128" rx="8" />
-                  <!-- Cap & Pedestal Plan Outline -->
-                  <rect class="draw-outline" x="158" y="42" width="204" height="92" rx="4" />
-                  <rect class="draw-outline draw-outline-thin" x="206" y="34" width="108" height="108" rx="2" />
-                  <!-- Elongated Foundation Bolt Slots -->
-                  <rect class="draw-outline" x="56" y="72" width="36" height="32" rx="16" />
-                  <rect class="draw-outline" x="428" y="72" width="36" height="32" rx="16" />
-                  <!-- Cap Hex Bolt Heads -->
-                  <circle class="draw-outline" cx="191" cy="88" r="12" />
-                  <circle class="draw-outline" cx="329" cy="88" r="12" />
-                  <!-- Central M10x1 Port -->
-                  <circle class="draw-outline" cx="260" cy="88" r="8" />
-
-                  <!-- Top Plan Centerlines -->
-                  <line class="draw-centerline" x1="12" y1="88" x2="508" y2="88" />
-                  <line class="draw-centerline" x1="260" y1="8" x2="260" y2="170" />
-                  <line class="draw-centerline" x1="74" y1="54" x2="74" y2="122" />
-                  <line class="draw-centerline" x1="446" y1="54" x2="446" y2="122" />
-
-                  <!-- Top Plan Dimension -->
-                  <line class="draw-dimension" x1="498" y1="24" x2="534" y2="24" />
-                  <line class="draw-dimension" x1="498" y1="152" x2="534" y2="152" />
-                  <path class="draw-dimension"
-                    d="M 526 24 L 526 152 M 526 24 L 522 33 M 526 24 L 530 33 M 526 152 L 522 143 M 526 152 L 530 143" />
-
-                  <g class="draw-gdt" font-family="var(--font-paper-mono), monospace" font-size="11"
-                    fill="var(--color-text-sub)">
-                    <text x="218" y="178">TOP PLAN VIEW</text>
-                    <text x="536" y="92">ALIGNED SLOTS</text>
-                  </g>
+                <g stroke="#A5B4AC" stroke-width="1" stroke-opacity="0.65">
+                  <line x1="240" y1="75" x2="560" y2="75"/>
+                  <line x1="240" y1="65" x2="240" y2="270" stroke-dasharray="4 4"/>
+                  <line x1="560" y1="65" x2="560" y2="270" stroke-dasharray="4 4"/>
+                  <text x="400" y="64" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="14">Ø120.0</text>
+                  <line x1="175" y1="130" x2="175" y2="410"/>
+                  <line x1="165" y1="130" x2="400" y2="130" stroke-dasharray="4 4"/>
+                  <line x1="165" y1="410" x2="400" y2="410" stroke-dasharray="4 4"/>
+                  <text x="160" y="275" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="14" transform="rotate(-90 160 275)">100.0</text>
                 </g>
-
-                <!-- TITLE BLOCK (Bottom Right) -->
-                <g transform="translate(690, 444)">
-                  <rect class="draw-outline" x="0" y="0" width="334" height="156" rx="3" />
-                  <line class="draw-outline draw-outline-thin" x1="0" y1="42" x2="334" y2="42" />
-                  <line class="draw-outline draw-outline-thin" x1="0" y1="96" x2="334" y2="96" />
-                  <line class="draw-outline draw-outline-thin" x1="176" y1="42" x2="176" y2="156" />
-                  <g class="draw-gdt" font-family="var(--font-paper-mono), monospace">
-                    <text x="16" y="26" font-size="12" fill="var(--color-text-main)">ACHARYA N CO · HYDERABAD</text>
-                    <text x="16" y="64" font-size="10" fill="var(--color-text-sub)">ASSEMBLY</text>
-                    <text x="16" y="81" font-size="11" fill="var(--color-text-main)">SPLIT PLUMMER BLOCK</text>
-                    <text x="190" y="64" font-size="10" fill="var(--color-text-sub)">BORE FIT</text>
-                    <text x="190" y="81" font-size="11" fill="var(--color-brand)">Ø50.00 mm H7</text>
-                    <text x="16" y="118" font-size="10" fill="var(--color-text-sub)">FASTENERS / PORT</text>
-                    <text x="16" y="135" font-size="11" fill="var(--color-text-main)">GRADE 8.8 · M10x1</text>
-                    <text x="190" y="118" font-size="10" fill="var(--color-text-sub)">MATERIALS</text>
-                    <text x="190" y="135" font-size="11" fill="var(--color-text-main)">GG-25 · SAE 660</text>
+                <g class="acharya-gear-spin">
+                  <circle cx="400" cy="270" r="160" stroke="#00FF88" stroke-width="1.2" stroke-dasharray="6 6" stroke-opacity="0.6"/>
+                  <circle cx="400" cy="270" r="136" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle cx="400" cy="270" r="108" stroke="#00FF88" stroke-width="1.8"/>
+                  <circle cx="400" cy="270" r="72" stroke="#FFFFFF" stroke-width="1.6"/>
+                  <circle cx="400" cy="270" r="46" stroke="#00FF88" stroke-width="2.4"/>
+                  <g stroke="#FFFFFF" stroke-width="2">
+                    <rect x="390" y="108" width="20" height="24" rx="2"/>
+                    <rect x="390" y="408" width="20" height="24" rx="2"/>
+                    <rect x="238" y="260" width="24" height="20" rx="2"/>
+                    <rect x="538" y="260" width="24" height="20" rx="2"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(45 400 270)"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(90 400 270)"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(135 400 270)"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(225 400 270)"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(270 400 270)"/>
+                    <rect x="390" y="108" width="20" height="24" rx="2" transform="rotate(315 400 270)"/>
                   </g>
                 </g>
               </svg>

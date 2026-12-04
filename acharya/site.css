@@ -781,3 +781,34 @@ footer {
     stroke-dashoffset: 0 !important;
   }
 }
+
+.acharya-gear-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: acharya-gear-rotate 28s linear infinite;
+}
+
+.acharya-gear-spin-slow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: acharya-gear-rotate-rev 42s linear infinite;
+}
+
+.acharya-gear-pulse {
+  animation: acharya-gear-glow 3.5s ease-in-out infinite;
+}
+
+@keyframes acharya-gear-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes acharya-gear-rotate-rev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes acharya-gear-glow {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.95; }
+}
