@@ -10,14 +10,28 @@
 }
 
 html.dark {
-  --color-brand: #16A765;
-  --color-forest: #151B18;
-  --color-background-main: #080B0A;
-  --color-background-soft: #151B18;
-  --color-text-main: #E8EDE9;
-  --color-text-sub: #A5AEA8;
-  --color-border-line: rgba(174, 183, 178, 0.16);
-  --color-border-sub: rgba(22, 167, 101, 0.32);
+  --color-brand: #00FF88;
+  --color-forest: #0B2E1F;
+  --color-background-main: #050A07;
+  --color-background-soft: #0C1610;
+  --color-text-main: #FFFFFF;
+  --color-text-sub: #A5B4AC;
+  --color-border-line: rgba(0, 255, 136, 0.14);
+  --color-border-sub: rgba(0, 255, 136, 0.28);
+}
+
+/* Dark-only mode: hide light theme toggles */
+[data-theme-toggle],
+[role="radiogroup"][aria-label="Theme switcher"] {
+  display: none !important;
+}
+
+.acharya-brand-a {
+  color: #00FF88;
+}
+
+.acharya-brand-n {
+  color: #F59E0B;
 }
 
 *,
