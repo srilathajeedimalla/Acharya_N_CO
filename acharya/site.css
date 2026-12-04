@@ -715,6 +715,20 @@ footer {
 }
 
 /* Cinematic Hero Section Redesign */
+main > section:first-of-type {
+  background-image: url('img/hero-bg.jpg');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+}
+
+#hero-drawing-wrap {
+  display: none;
+}
+
 #hero-h1 {
   animation: acharya-hero-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
