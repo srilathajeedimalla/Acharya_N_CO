@@ -1145,3 +1145,226 @@ main>section:first-of-type>.grid-layout {
     animation: none !important;
   }
 }
+
+
+
+/* ==========================================
+   STICKY GLASSMORPHISM NAVIGATION
+   ACHARYA N CO
+   ========================================== */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* Desktop and mobile sticky header */
+.acharya-glass-nav {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+
+  background: rgba(3, 17, 10, 0.68) !important;
+
+  backdrop-filter: blur(22px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;
+
+  border-bottom: 1px solid rgba(0, 255, 136, 0.25) !important;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.25),
+    0 1px 0 rgba(0, 255, 136, 0.05);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* Navigation layout */
+.acharya-glass-nav nav {
+  min-height: 64px;
+}
+
+/* Logo and brand name */
+.acharya-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.acharya-wordmark:hover {
+  opacity: 0.85;
+}
+
+.acharya-wordmark img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+/* Navigation links */
+.acharya-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.acharya-nav-list a {
+  position: relative;
+  padding: 10px 12px;
+  color: #e7eee9 !important;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Green underline hover animation */
+.acharya-nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 5px;
+  height: 2px;
+  background: #00ff88;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.acharya-nav-list a:hover {
+  color: #00ff88 !important;
+}
+
+.acharya-nav-list a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Navigation action buttons */
+.acharya-glass-nav a[data-slot="button"] {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.acharya-glass-nav a[data-slot="button"]:hover {
+  border-color: #00ff88;
+  transform: translateY(-2px);
+  box-shadow: 0 0 16px rgba(0, 255, 136, 0.16);
+}
+
+/* Theme button */
+.acharya-theme-toggle {
+  border-radius: 10px;
+  background: rgba(0, 255, 136, 0.06);
+  transition: all 0.3s ease;
+}
+
+.acharya-theme-toggle:hover {
+  border-color: #00ff88;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+}
+
+/* Mobile navigation drawer */
+.acharya-mobile-drawer {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+
+  padding: 22px 20px 25px;
+
+  background: rgba(3, 17, 10, 0.94);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+
+  border-bottom: 1px solid rgba(0, 255, 136, 0.25);
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+
+  animation: navSlideDown 0.25s ease both;
+}
+
+.acharya-mobile-drawer[hidden] {
+  display: none !important;
+}
+
+.acharya-mobile-drawer ul {
+  padding: 0;
+  margin: 0;
+}
+
+.acharya-mobile-drawer a {
+  display: block;
+  padding: 13px 12px;
+  color: #ffffff !important;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.acharya-mobile-drawer ul a:hover {
+  color: #00ff88 !important;
+  background: rgba(0, 255, 136, 0.09);
+  padding-left: 18px;
+}
+
+/* Mobile menu button */
+[data-mobile-nav-trigger] {
+  border: 1px solid rgba(0, 255, 136, 0.35);
+  background: rgba(0, 255, 136, 0.07);
+  color: #00ff88;
+  border-radius: 9px;
+  transition: all 0.3s ease;
+}
+
+[data-mobile-nav-trigger]:hover {
+  background: rgba(0, 255, 136, 0.15);
+  border-color: #00ff88;
+}
+
+/* Menu animation */
+@keyframes navSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Prevent sections from hiding behind sticky header */
+main section[id] {
+  scroll-margin-top: 85px;
+}
+
+/* Responsive navigation */
+@media (max-width: 1023px) {
+  .acharya-mobile-drawer {
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .acharya-glass-nav,
+  .acharya-nav-list a,
+  .acharya-mobile-drawer {
+    animation: none !important;
+    transition: none !important;
+  }
+}

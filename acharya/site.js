@@ -147,4 +147,84 @@
       }
     });
   }
+
+
+
+
+  // ==========================================
+  // MOBILE NAVIGATION MENU
+  // ==========================================
+
+  const mobileMenuButton = document.querySelector(
+    '[data-mobile-nav-trigger]'
+  );
+
+  const mobileMenu = document.getElementById(
+    'mobile-nav-drawer'
+  );
+
+  if (mobileMenuButton && mobileMenu) {
+
+    function closeMobileMenu() {
+      mobileMenu.hidden = true;
+
+      mobileMenuButton.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+
+      mobileMenuButton.setAttribute(
+        'aria-label',
+        'Open menu'
+      );
+    }
+
+    function openMobileMenu() {
+      mobileMenu.hidden = false;
+
+      mobileMenuButton.setAttribute(
+        'aria-expanded',
+        'true'
+      );
+
+      mobileMenuButton.setAttribute(
+        'aria-label',
+        'Close menu'
+      );
+    }
+
+    mobileMenuButton.addEventListener('click', () => {
+      const isOpen =
+        mobileMenuButton.getAttribute('aria-expanded') === 'true';
+
+      if (isOpen) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+    });
+
+    // Close menu after selecting a section
+    mobileMenu.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        closeMobileMenu();
+      });
+    });
+
+    // Close menu with Escape key
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        closeMobileMenu();
+      }
+    });
+
+    // Close mobile menu when switching to desktop
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024) {
+        closeMobileMenu();
+      }
+    });
+
+  }
+
 })();
