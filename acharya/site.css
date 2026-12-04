@@ -698,12 +698,25 @@ footer {
 
 #hero-drawing-wrap {
   max-width: 100%;
+  width: 100% !important;
   border: 1px solid rgba(22, 167, 101, 0.24);
   background-color: rgba(21, 27, 24, 0.6);
   border-radius: 0.75rem;
   padding: 1rem;
   box-shadow: 0 20px 50px -15px rgba(22, 167, 101, 0.18);
   animation: acharya-hero-scale 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+@media (min-width: 1024px) {
+  #hero-cta-row {
+    grid-column: 1 / 7 !important;
+  }
+
+  #hero-drawing-wrap {
+    grid-column: 7 / 13 !important;
+    grid-row: 1 / 3 !important;
+    align-self: center;
+  }
 }
 
 @keyframes acharya-hero-up {
