@@ -2304,3 +2304,52 @@ main>section:first-of-type {
     height: 24px;
   }
 }
+
+/* =================================
+   ACHARYA N CO - FOOTER WORDMARK
+================================= */
+
+.footer-brand-wordmark {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(65px, 12vw, 190px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.075em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-align: center;
+  color: #F5F5F0;
+  overflow: hidden;
+}
+
+/* A - Emerald Green */
+.footer-brand-wordmark .brand-a {
+  color: #00E88F;
+}
+
+/* N - Gold */
+.footer-brand-wordmark .brand-n {
+  color: #D6A84B;
+}
+
+/* CO - White */
+.footer-brand-wordmark .brand-co {
+  color: #F5F5F0;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footer-brand-wordmark {
+    font-size: clamp(55px, 11vw, 115px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-brand-wordmark {
+    font-size: clamp(35px, 10.5vw, 65px);
+    letter-spacing: -0.065em;
+    white-space: normal;
+  }
+}
