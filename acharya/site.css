@@ -2041,3 +2041,211 @@ main>section:first-of-type {
     padding-bottom: 38px !important;
   }
 }
+
+
+/* ============================================
+   FEATURED PROJECT 01 - MATCH PROJECT 02
+   ACHARYA N CO
+============================================ */
+
+/* Same card background and border */
+#project-01 {
+  background: #202A24 !important;
+  border: 1px solid rgba(22, 163, 74, 0.28);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Match the second project's text panel */
+#project-01 .acharya-story-panel-1 {
+  background: linear-gradient(135deg,
+      #202A24 0%,
+      #17231D 100%) !important;
+}
+
+/* Image presentation */
+#project-01 .acharya-story-media {
+  background: #101712 !important;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* First project image */
+#project-01 .acharya-story-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  object-position: center;
+
+  animation: slideCADMotion 6s ease-in-out infinite;
+
+  filter: drop-shadow(0 8px 15px rgba(0, 255, 136, 0.08));
+
+  transition: filter 0.5s ease;
+}
+
+/* Floating CAD animation */
+@keyframes slideCADMotion {
+
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-8px) scale(1.025);
+  }
+}
+
+/* Desktop hover */
+@media (hover: hover) and (pointer: fine) {
+
+  #project-01:hover .acharya-story-media img {
+    animation-play-state: paused;
+
+    transform: scale(1.06);
+
+    filter: drop-shadow(0 0 22px rgba(0, 255, 136, 0.25));
+  }
+
+  #project-01:hover {
+    border-color: rgba(0, 255, 136, 0.65);
+    transition: border-color 0.4s ease;
+  }
+}
+
+/* ============================================
+   DESKTOP RESPONSIVE
+============================================ */
+
+@media (min-width: 1024px) {
+
+  #project-01 {
+    flex-direction: row !important;
+    min-height: 420px;
+  }
+
+  #project-01 .acharya-story-panel-1 {
+    flex: 1 1 48% !important;
+    min-height: 420px;
+  }
+
+  #project-01 .acharya-story-media {
+    flex: 1 1 52% !important;
+    height: auto !important;
+    min-height: 420px;
+  }
+}
+
+/* ============================================
+   TABLET RESPONSIVE
+============================================ */
+
+@media (min-width: 600px) and (max-width: 1023px) {
+
+  #featured-projects-carousel [data-blossom-slide="true"] {
+    width: calc(100% - 24px);
+  }
+
+  #project-01 {
+    flex-direction: column !important;
+  }
+
+  #project-01 .acharya-story-panel-1 {
+    min-height: 340px !important;
+    padding: 28px !important;
+  }
+
+  #project-01 .acharya-story-media {
+    width: 100% !important;
+    height: 320px !important;
+    padding: 20px;
+  }
+
+  #project-01 .acharya-story-media img {
+    max-height: 280px;
+  }
+}
+
+/* ============================================
+   MOBILE RESPONSIVE
+============================================ */
+
+@media (max-width: 599px) {
+
+  #featured-projects-carousel {
+    gap: 12px;
+  }
+
+  #featured-projects-carousel [data-blossom-slide="true"] {
+    width: calc(100% - 20px) !important;
+  }
+
+  #project-01 {
+    flex-direction: column !important;
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  #project-01 .acharya-story-panel-1 {
+    width: 100%;
+    min-height: auto !important;
+    padding: 22px 18px !important;
+  }
+
+  #project-01 .acharya-story-media {
+    width: 100% !important;
+    height: 240px !important;
+    min-height: 240px !important;
+    padding: 14px;
+  }
+
+  #project-01 .acharya-story-media img {
+    width: 100%;
+    height: 100%;
+    max-height: 220px;
+    object-fit: contain;
+  }
+
+  #project-01 h3 {
+    font-size: 25px !important;
+    line-height: 1.25 !important;
+    margin-top: 16px !important;
+  }
+
+  #project-01 .acharya-story-panel-1>div>div {
+    gap: 18px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+
+  #project-01 .acharya-story-panel-1 {
+    padding: 17px 14px !important;
+  }
+
+  #project-01 h3 {
+    font-size: 22px !important;
+  }
+
+  #project-01 .acharya-story-media {
+    height: 205px !important;
+    min-height: 205px !important;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+  #project-01 .acharya-story-media img {
+    animation: none !important;
+    transition: none !important;
+  }
+}
