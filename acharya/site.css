@@ -1660,7 +1660,7 @@ main video {
 
 /* Comprehensive Responsive Polish Across All Devices */
 @media (max-width: 767px) {
-  main > section:first-of-type {
+  main>section:first-of-type {
     min-height: auto;
     padding-top: 2rem;
     padding-bottom: 2.5rem;
@@ -1683,11 +1683,11 @@ main video {
     justify-content: center;
   }
 
-  #featured-projects-carousel [data-blossom-slide="true"] > a {
+  #featured-projects-carousel [data-blossom-slide="true"]>a {
     flex-direction: column !important;
   }
 
-  #featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+  #featured-projects-carousel [data-blossom-slide="true"]>a>div:last-child {
     min-height: 180px;
     padding: 1rem;
   }
@@ -1701,7 +1701,7 @@ main video {
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
-  main > section:first-of-type {
+  main>section:first-of-type {
     min-height: 70vh;
     background-position: 75% center;
   }
@@ -1714,7 +1714,7 @@ main video {
 
 /* Comprehensive Responsive Polish Across All Devices */
 @media (max-width: 767px) {
-  main > section:first-of-type {
+  main>section:first-of-type {
     min-height: auto;
     padding-top: 2rem;
     padding-bottom: 2.5rem;
@@ -1737,11 +1737,11 @@ main video {
     justify-content: center;
   }
 
-  #featured-projects-carousel [data-blossom-slide="true"] > a {
+  #featured-projects-carousel [data-blossom-slide="true"]>a {
     flex-direction: column !important;
   }
 
-  #featured-projects-carousel [data-blossom-slide="true"] > a > div:last-child {
+  #featured-projects-carousel [data-blossom-slide="true"]>a>div:last-child {
     min-height: 180px;
     padding: 1rem;
   }
@@ -1755,7 +1755,7 @@ main video {
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
-  main > section:first-of-type {
+  main>section:first-of-type {
     min-height: 70vh;
     background-position: 75% center;
   }
@@ -1870,7 +1870,7 @@ main video {
   padding: 5px;
   transform-origin: center;
   animation: acharya-discipline-float 6.5s ease-in-out infinite;
-  transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .4s ease;
+  transition: transform .55s cubic-bezier(.2, .7, .2, 1), filter .4s ease;
   will-change: transform;
 }
 
@@ -1905,7 +1905,7 @@ main video {
   text-align: right;
 }
 
-#disciplines .acharya-discipline-item article > div.relative.z-10 {
+#disciplines .acharya-discipline-item article>div.relative.z-10 {
   padding-top: 17px !important;
 }
 
@@ -1925,8 +1925,15 @@ main video {
 }
 
 @keyframes acharya-discipline-float {
-  0%, 100% { transform: translate3d(0, 0, 0); }
-  50% { transform: translate3d(0, -5px, 0); }
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -2003,10 +2010,34 @@ main video {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   #disciplines .acharya-industry-visual img,
   #disciplines .acharya-discipline-item article {
     animation: none !important;
     transition: none !important;
     transform: none !important;
+  }
+}
+
+
+/* =====================================
+   HERO SECTION - BOTTOM SPACING FIX
+===================================== */
+
+main>section:first-of-type {
+  padding-bottom: 65px !important;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  main>section:first-of-type {
+    padding-bottom: 50px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  main>section:first-of-type {
+    padding-bottom: 38px !important;
   }
 }
