@@ -2249,3 +2249,58 @@ main>section:first-of-type {
     transition: none !important;
   }
 }
+
+
+/* =================================
+   FLOATING INSTAGRAM BUTTON
+================================= */
+
+.floating-instagram {
+  position: fixed;
+  right: 25px;
+  bottom: 105px;
+
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  background: linear-gradient(135deg,
+      #833AB4,
+      #E1306C,
+      #FCAF45);
+
+  border-radius: 50%;
+
+  box-shadow: 0 5px 20px rgba(225, 48, 108, 0.3);
+
+  z-index: 9999;
+
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.floating-instagram:hover {
+  transform: translateY(-5px) scale(1.08);
+
+  box-shadow: 0 8px 25px rgba(225, 48, 108, 0.45);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .floating-instagram {
+    width: 50px;
+    height: 50px;
+    right: 18px;
+    bottom: 95px;
+  }
+
+  .floating-instagram svg {
+    width: 24px;
+    height: 24px;
+  }
+}
