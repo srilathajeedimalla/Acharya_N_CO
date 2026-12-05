@@ -2030,3 +2030,35 @@ main video {
     font-size: 15px;
   }
 }
+
+
+/* MOBILE: DISPLAY COMPLETE CAD BACKGROUND IMAGE */
+
+@media (max-width: 767px) {
+
+  main>section:first-of-type {
+    background-image:
+      linear-gradient(rgba(1, 9, 5, 0.45),
+        rgba(1, 9, 5, 0.45)),
+      url("img/hero-gear.png") !important;
+
+    background-repeat: no-repeat !important;
+
+    /* Display the complete image width */
+    background-size: 100% auto !important;
+
+    /* Keep image centered */
+    background-position: center center !important;
+
+    background-color: #020b06;
+  }
+
+}
+
+/* Small mobile devices */
+@media (max-width: 380px) {
+  main>section:first-of-type {
+    background-size: 100% auto !important;
+    background-position: center center !important;
+  }
+}
