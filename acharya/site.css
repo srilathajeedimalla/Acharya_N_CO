@@ -2249,26 +2249,3 @@ main>section:first-of-type {
     transition: none !important;
   }
 }
-
-/* AP Labs Design Instagram Footer Link */
-
-.footer-instagram-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #b8c9bf;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  transition: color 0.3s ease,
-    transform 0.3s ease;
-}
-
-.footer-instagram-link i {
-  font-size: 19px;
-}
-
-.footer-instagram-link:hover {
-  color: #00e88f;
-  transform: translateY(-3px);
-}
