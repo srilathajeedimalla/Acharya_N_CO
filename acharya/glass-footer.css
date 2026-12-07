@@ -282,3 +282,41 @@ footer .acharya-wordmark:hover .acharya-wordmark-text {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Bottom oversized footer wordmark: ACHARYA N CO */
+footer .footer-brand-wordmark {
+  font-family: 'Space Grotesk', 'Manrope', sans-serif !important;
+  font-size: clamp(3.25rem, 11.5vw, 11.5rem) !important;
+  font-weight: 700 !important;
+  line-height: .88 !important;
+  letter-spacing: -.085em !important;
+  text-transform: uppercase;
+  font-feature-settings: 'ss01' on, 'cv02' on;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  color: #eef3ef !important;
+}
+
+footer .footer-brand-wordmark .brand-a {
+  color: #00d889 !important;
+  font-weight: 700 !important;
+}
+
+footer .footer-brand-wordmark .brand-n {
+  color: #c7d2cb !important;
+  font-weight: 700 !important;
+}
+
+footer .footer-brand-wordmark .brand-co {
+  color: #f4f7f5 !important;
+  font-weight: 600 !important;
+  letter-spacing: -.09em !important;
+}
+
+@media (max-width: 600px) {
+  footer .footer-brand-wordmark {
+    font-size: clamp(2.5rem, 10.2vw, 4rem) !important;
+    letter-spacing: -.075em !important;
+    white-space: nowrap;
+  }
+}
