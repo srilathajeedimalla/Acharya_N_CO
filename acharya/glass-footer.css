@@ -1,0 +1,284 @@
+/* Acharya N Co — glassmorphism navigation + premium footer brand typography.
+   Load this stylesheet AFTER site.css, redesign.css and navbar.css. */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --anc-glass: rgba(9, 14, 12, .70);
+  --anc-glass-strong: rgba(8, 13, 11, .94);
+  --anc-glass-line: rgba(218, 235, 225, .17);
+  --anc-glass-highlight: rgba(255, 255, 255, .075);
+  --anc-green: #00d889;
+}
+
+/* Glass surface for desktop + mobile headers */
+header.acharya-glass-nav {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  background: var(--anc-glass) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--anc-glass-line) !important;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, .20), inset 0 1px 0 rgba(255,255,255,.055) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(165%) !important;
+  backdrop-filter: blur(24px) saturate(165%) !important;
+  transition: background .28s ease, box-shadow .28s ease, border-color .28s ease !important;
+}
+
+/* Desktop navbar: refined spacing, glass pills and clear CTA hierarchy */
+@media (min-width: 1024px) {
+  header.acharya-glass-nav.lg\:block > .grid-layout {
+    width: min(100% - 64px, 1440px) !important;
+    max-width: 1440px !important;
+    margin-inline: auto !important;
+  }
+
+  header.acharya-glass-nav.lg\:block nav[aria-label="Main"] {
+    min-height: 76px !important;
+    height: 76px !important;
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-wordmark {
+    gap: 11px !important;
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-wordmark img {
+    width: 40px !important;
+    height: 40px !important;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px !important;
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-wordmark-text {
+    color: #f3f7f4 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    letter-spacing: -.055em !important;
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-nav-list {
+    gap: 5px !important;
+    padding: 5px !important;
+    border: 1px solid rgba(255,255,255,.085) !important;
+    border-radius: 13px !important;
+    background: rgba(255,255,255,.045) !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.045) !important;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-nav-list a {
+    height: 39px !important;
+    padding: 0 13px !important;
+    border-radius: 8px !important;
+    color: rgba(235,243,238,.76) !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: .015em !important;
+    transition: color .2s ease, background .2s ease, transform .2s ease !important;
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-nav-list a:hover,
+  header.acharya-glass-nav.lg\:block .acharya-nav-list a:focus-visible {
+    color: #fff !important;
+    background: rgba(0,216,137,.12) !important;
+    outline: 1px solid rgba(0,216,137,.24);
+  }
+
+  header.acharya-glass-nav.lg\:block .acharya-theme-toggle {
+    width: 40px !important;
+    height: 40px !important;
+    border: 1px solid var(--anc-glass-line) !important;
+    border-radius: 10px !important;
+    background: rgba(255,255,255,.055) !important;
+    color: #e8f0eb !important;
+  }
+
+  header.acharya-glass-nav.lg\:block a[data-slot="button"] {
+    min-height: 42px !important;
+    padding: 0 15px !important;
+    border-radius: 9px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease !important;
+  }
+
+  header.acharya-glass-nav.lg\:block a[data-slot="button"][href*="wa.me"] {
+    color: #eaf5ee !important;
+    border: 1px solid rgba(0,216,137,.40) !important;
+    background: rgba(0,216,137,.09) !important;
+  }
+
+  header.acharya-glass-nav.lg\:block a[data-slot="button"][href="#contact"] {
+    color: #06130c !important;
+    border: 1px solid var(--anc-green) !important;
+    background: var(--anc-green) !important;
+    box-shadow: 0 5px 20px rgba(0,216,137,.18) !important;
+  }
+
+  header.acharya-glass-nav.lg\:block a[data-slot="button"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,216,137,.18) !important;
+  }
+}
+
+/* Compact laptop layout */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  header.acharya-glass-nav.lg\:block > .grid-layout {
+    width: calc(100% - 32px) !important;
+  }
+  header.acharya-glass-nav.lg\:block .acharya-nav-list { gap: 1px !important; }
+  header.acharya-glass-nav.lg\:block .acharya-nav-list a {
+    padding-inline: 9px !important;
+    font-size: 11px !important;
+  }
+  header.acharya-glass-nav.lg\:block a[data-slot="button"] {
+    padding-inline: 10px !important;
+    font-size: 11px !important;
+  }
+}
+
+/* Mobile/tablet glass header and dropdown drawer */
+@media (max-width: 1023px) {
+  header.acharya-glass-nav.lg\:hidden {
+    background: var(--anc-glass) !important;
+  }
+
+  header.acharya-glass-nav.lg\:hidden > div {
+    height: 64px !important;
+    min-height: 64px !important;
+    padding-inline: clamp(16px, 4vw, 26px) !important;
+    background: transparent !important;
+    border-bottom: 1px solid var(--anc-glass-line) !important;
+  }
+
+  header.acharya-glass-nav.lg\:hidden .acharya-wordmark {
+    gap: 9px !important;
+    color: #f4f7f5 !important;
+  }
+
+  header.acharya-glass-nav.lg\:hidden .acharya-wordmark-text {
+    color: #f4f7f5 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: -.05em !important;
+  }
+
+  header.acharya-glass-nav.lg\:hidden .acharya-theme-toggle,
+  header.acharya-glass-nav.lg\:hidden [data-mobile-nav-trigger] {
+    width: 40px !important;
+    height: 40px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 1px solid var(--anc-glass-line) !important;
+    border-radius: 10px !important;
+    background: rgba(255,255,255,.065) !important;
+    color: #eff6f1 !important;
+  }
+
+  header.acharya-glass-nav.lg\:hidden [data-mobile-nav-trigger] {
+    border-color: rgba(0,216,137,.42) !important;
+    color: var(--anc-green) !important;
+    background: rgba(0,216,137,.09) !important;
+  }
+
+  #mobile-nav-drawer {
+    position: fixed !important;
+    top: 64px !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 999 !important;
+    max-height: calc(100dvh - 64px) !important;
+    overflow-y: auto !important;
+    padding: 18px clamp(18px, 5vw, 28px) 24px !important;
+    border: 1px solid rgba(255,255,255,.13) !important;
+    border-top: 0 !important;
+    border-radius: 0 0 16px 16px !important;
+    background: rgba(8,13,11,.93) !important;
+    box-shadow: 0 24px 48px rgba(0,0,0,.38) !important;
+    -webkit-backdrop-filter: blur(26px) saturate(160%) !important;
+    backdrop-filter: blur(26px) saturate(160%) !important;
+  }
+
+  #mobile-nav-drawer[hidden] { display: none !important; }
+
+  #mobile-nav-drawer ul { gap: 5px !important; }
+
+  #mobile-nav-drawer ul a {
+    display: flex !important;
+    align-items: center !important;
+    min-height: 48px !important;
+    padding: 0 14px !important;
+    border: 1px solid transparent !important;
+    border-radius: 9px !important;
+    color: rgba(239,246,241,.88) !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    transition: background .2s ease, color .2s ease, border-color .2s ease !important;
+  }
+
+  #mobile-nav-drawer ul a:hover,
+  #mobile-nav-drawer ul a:focus-visible {
+    color: #fff !important;
+    border-color: rgba(0,216,137,.24) !important;
+    background: rgba(0,216,137,.10) !important;
+    outline: none;
+  }
+
+  #mobile-nav-drawer > div:last-child {
+    gap: 10px !important;
+    padding-top: 16px !important;
+    border-top: 1px solid var(--anc-glass-line) !important;
+  }
+
+  #mobile-nav-drawer > div:last-child a {
+    display: flex !important;
+    min-height: 44px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 9px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+  }
+}
+
+/* Footer company name — distinctive premium engineering wordmark */
+footer .acharya-wordmark .acharya-wordmark-text {
+  display: inline-block;
+  color: #f4f7f5 !important;
+  font-family: 'Space Grotesk', 'Manrope', sans-serif !important;
+  font-size: clamp(1.45rem, 2.4vw, 2rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.065em !important;
+  text-transform: none !important;
+  text-shadow: 0 2px 18px rgba(0,216,137,.10);
+  transition: color .25s ease, text-shadow .25s ease !important;
+}
+
+footer .acharya-wordmark:hover .acharya-wordmark-text {
+  color: #fff !important;
+  text-shadow: 0 0 22px rgba(0,216,137,.24);
+}
+
+@media (max-width: 480px) {
+  footer .acharya-wordmark .acharya-wordmark-text { font-size: 1.45rem !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header.acharya-glass-nav,
+  header.acharya-glass-nav *,
+  #mobile-nav-drawer,
+  #mobile-nav-drawer * {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
