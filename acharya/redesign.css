@@ -82,68 +82,64 @@
   }
 }
 
-/* Six Distinct Discipline Card Background Themes */
-#disciplines .group article {
-  border-radius: 14px;
-  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+/* Six Distinct Discipline Image Container (.acharya-card-graphic) Backgrounds */
+#disciplines .group .acharya-card-graphic {
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid rgba(174, 187, 180, 0.22);
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
-#disciplines .group:nth-of-type(1) article {
-  background: linear-gradient(145deg, #171D1B 0%, #26312D 100%) !important;
-  border-color: rgba(174, 187, 180, 0.28) !important;
+#disciplines .group:nth-of-type(1) .acharya-card-graphic {
+  background: linear-gradient(145deg, #171D1B 0%, #26312D 100%);
+  border-color: rgba(174, 187, 180, 0.28);
 }
-#disciplines .group:nth-of-type(1) article:hover {
-  border-color: #00B982 !important;
-  box-shadow: 0 12px 28px -8px rgba(0, 185, 130, 0.25);
-  transform: translateY(-3px);
-}
-
-#disciplines .group:nth-of-type(2) article {
-  background: linear-gradient(145deg, #101B2B 0%, #1D3046 100%) !important;
-  border-color: rgba(175, 199, 217, 0.28) !important;
-}
-#disciplines .group:nth-of-type(2) article:hover {
-  border-color: #54B8E8 !important;
-  box-shadow: 0 12px 28px -8px rgba(84, 184, 232, 0.25);
-  transform: translateY(-3px);
+#disciplines .group:nth-of-type(1) article:hover .acharya-card-graphic {
+  border-color: #00B982;
+  box-shadow: 0 10px 24px -8px rgba(0, 185, 130, 0.28);
 }
 
-#disciplines .group:nth-of-type(3) article {
-  background: linear-gradient(145deg, #24282B 0%, #394147 100%) !important;
-  border-color: rgba(198, 205, 208, 0.28) !important;
+#disciplines .group:nth-of-type(2) .acharya-card-graphic {
+  background: linear-gradient(145deg, #101B2B 0%, #1D3046 100%);
+  border-color: rgba(175, 199, 217, 0.28);
 }
-#disciplines .group:nth-of-type(3) article:hover {
-  border-color: #A8B9B0 !important;
-  box-shadow: 0 12px 28px -8px rgba(168, 185, 176, 0.25);
-  transform: translateY(-3px);
-}
-
-#disciplines .group:nth-of-type(4) article {
-  background: linear-gradient(145deg, #292019 0%, #403025 100%) !important;
-  border-color: rgba(213, 185, 149, 0.28) !important;
-}
-#disciplines .group:nth-of-type(4) article:hover {
-  border-color: #C58C56 !important;
-  box-shadow: 0 12px 28px -8px rgba(197, 140, 86, 0.25);
-  transform: translateY(-3px);
+#disciplines .group:nth-of-type(2) article:hover .acharya-card-graphic {
+  border-color: #54B8E8;
+  box-shadow: 0 10px 24px -8px rgba(84, 184, 232, 0.28);
 }
 
-#disciplines .group:nth-of-type(5) article {
-  background: linear-gradient(145deg, #10241D 0%, #1D382D 100%) !important;
-  border-color: rgba(178, 201, 188, 0.28) !important;
+#disciplines .group:nth-of-type(3) .acharya-card-graphic {
+  background: linear-gradient(145deg, #24282B 0%, #394147 100%);
+  border-color: rgba(198, 205, 208, 0.28);
 }
-#disciplines .group:nth-of-type(5) article:hover {
-  border-color: #00D58B !important;
-  box-shadow: 0 12px 28px -8px rgba(0, 213, 139, 0.25);
-  transform: translateY(-3px);
+#disciplines .group:nth-of-type(3) article:hover .acharya-card-graphic {
+  border-color: #A8B9B0;
+  box-shadow: 0 10px 24px -8px rgba(168, 185, 176, 0.28);
 }
 
-#disciplines .group:nth-of-type(6) article {
-  background: linear-gradient(145deg, #201B2C 0%, #302840 100%) !important;
-  border-color: rgba(195, 185, 217, 0.28) !important;
+#disciplines .group:nth-of-type(4) .acharya-card-graphic {
+  background: linear-gradient(145deg, #292019 0%, #403025 100%);
+  border-color: rgba(213, 185, 149, 0.28);
 }
-#disciplines .group:nth-of-type(6) article:hover {
-  border-color: #9C82E8 !important;
-  box-shadow: 0 12px 28px -8px rgba(156, 130, 232, 0.25);
-  transform: translateY(-3px);
+#disciplines .group:nth-of-type(4) article:hover .acharya-card-graphic {
+  border-color: #C58C56;
+  box-shadow: 0 10px 24px -8px rgba(197, 140, 86, 0.28);
+}
+
+#disciplines .group:nth-of-type(5) .acharya-card-graphic {
+  background: linear-gradient(145deg, #10241D 0%, #1D382D 100%);
+  border-color: rgba(178, 201, 188, 0.28);
+}
+#disciplines .group:nth-of-type(5) article:hover .acharya-card-graphic {
+  border-color: #00D58B;
+  box-shadow: 0 10px 24px -8px rgba(0, 213, 139, 0.28);
+}
+
+#disciplines .group:nth-of-type(6) .acharya-card-graphic {
+  background: linear-gradient(145deg, #201B2C 0%, #302840 100%);
+  border-color: rgba(195, 185, 217, 0.28);
+}
+#disciplines .group:nth-of-type(6) article:hover .acharya-card-graphic {
+  border-color: #9C82E8;
+  box-shadow: 0 10px 24px -8px rgba(156, 130, 232, 0.28);
 }
