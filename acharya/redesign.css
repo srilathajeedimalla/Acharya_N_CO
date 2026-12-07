@@ -143,3 +143,17 @@
   border-color: #9C82E8;
   box-shadow: 0 10px 24px -8px rgba(156, 130, 232, 0.28);
 }
+
+/* Footer Bottom Architectural Wordmark Typography */
+footer > div:last-child p {
+  font-family: 'Space Grotesk', 'Manrope', sans-serif !important;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  background: linear-gradient(180deg, #F4F7F5 0%, #C7D0CC 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+footer > div:last-child p span {
+  -webkit-text-fill-color: initial;
+}
