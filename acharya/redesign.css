@@ -1,0 +1,93 @@
+/* Premium Acharya N Co redesign layer */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --anc-black: #080c0a;
+  --anc-panel: #101713;
+  --anc-silver: #c7d0cc;
+  --anc-green: #00e58b;
+}
+html, body { font-family: 'DM Sans', Inter, sans-serif; }
+h1,h2,h3,h4,.font-serif { font-family: 'Manrope', sans-serif !important; }
+.font-paper,.font-mono,.acharya-spec-chip-code,
+.acharya-hero-visual,.acharya-code-visual { font-family: 'IBM Plex Mono', monospace; }
+html { scroll-behavior: smooth; }
+.acharya-glass-nav {
+  background: rgba(7,12,9,.78) !important;
+  border-bottom: 1px solid rgba(199,208,204,.14) !important;
+  backdrop-filter: blur(20px) saturate(145%) !important;
+  box-shadow: 0 8px 30px rgba(0,0,0,.22);
+}
+.acharya-wordmark-text { letter-spacing: -.045em; font-family:'Manrope',sans-serif; font-weight:800; }
+.acharya-nav-list a { letter-spacing:.015em; transition:color .25s ease, background .25s ease; }
+.acharya-nav-list a:hover { color:var(--anc-green) !important; }
+.acharya-hero-visual {
+  grid-column: 7 / -1;
+  grid-row: 1 / span 2;
+  align-self: center;
+  position: relative;
+  min-width: 0;
+  margin: 1rem 0 2rem;
+  padding: 1rem;
+  border: 1px solid rgba(199,208,204,.2);
+  border-radius: 16px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 45%,rgba(0,229,139,.09),transparent 60%),linear-gradient(145deg,#111a15,#080d0a 75%);
+  box-shadow: 0 24px 80px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.06);
+}
+.acharya-hero-visual:after { content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.045) 50%,transparent 65%);transform:translateX(-100%);animation:anc-sheen 7s ease-in-out infinite; }
+.hero-visual-top,.hero-visual-bottom { display:flex;justify-content:space-between;gap:1rem;color:#9ba9a2;font-size:10px;letter-spacing:.15em; }
+.hero-visual-bottom { padding-top:.25rem; }
+.live-dot:before { content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--anc-green);margin-right:8px;box-shadow:0 0 12px var(--anc-green); }
+.cad-svg { display:block;width:100%;height:auto;overflow:visible; }
+.cad-object { transform-box:fill-box;transform-origin:center;animation:anc-float 7s ease-in-out infinite,anc-rotate 28s linear infinite; }
+.acharya-code-visual {
+  position:relative;display:grid;place-items:center;min-height:230px;
+  margin:-.75rem -.75rem 1.2rem;padding:.6rem;
+  border:1px solid rgba(199,208,204,.13);border-radius:10px;
+  background:radial-gradient(ellipse at 50% 55%,rgba(0,229,139,.08),transparent 68%),#0c120f;
+  overflow:hidden;
+}
+.acharya-code-visual:before { content:"";position:absolute;inset:0;background:linear-gradient(rgba(180,200,190,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(180,200,190,.045) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(to bottom,black,transparent); }
+.acharya-code-visual .cad-svg { position:relative;z-index:1;max-height:260px; }
+.acharya-discipline-card { background:#0e1511 !important;border-color:rgba(199,208,204,.18) !important;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease !important; }
+.acharya-discipline-item:hover .acharya-discipline-card { transform:translateY(-6px);border-color:rgba(0,229,139,.55) !important;box-shadow:0 22px 50px rgba(0,0,0,.28); }
+.acharya-discipline-card h3 { color:#f0f4f1 !important;font-family:'Manrope',sans-serif;font-weight:700 !important; }
+.acharya-discipline-card p { color:#aab6b0 !important;line-height:1.7 !important; }
+.acharya-discipline-card .font-paper { color:var(--anc-green) !important;letter-spacing:.12em; }
+.acharya-code-visual .cad-object { animation-duration:7s,32s; }
+.acharya-discipline-item:hover .cad-object { animation-duration:4s,16s; }
+.acharya-social-links { display:flex;align-items:center;gap:1rem;margin-left:auto; }
+.acharya-social-links > span { color:#8e9b94;font:10px 'IBM Plex Mono',monospace;letter-spacing:.15em; }
+.acharya-social-links a { display:inline-flex;align-items:center;gap:.55rem;color:#c7d0cc;font-size:13px;font-weight:600;text-decoration:none;transition:color .2s ease,transform .2s ease; }
+.acharya-social-links a:hover { color:var(--anc-green);transform:translateY(-2px); }
+.acharya-social-links svg { width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6; }
+.acharya-social-links .social-fill { fill:currentColor;stroke:none; }
+.acharya-footer-link { font-family:'DM Sans',sans-serif !important;font-weight:500 !important;line-height:1.55 !important; }
+footer h3 { font-family:'IBM Plex Mono',monospace !important;font-size:11px !important;letter-spacing:.14em;text-transform:uppercase; }
+.acharya-footer-link:hover { transform:translateX(3px);display:inline-block; }
+.acharya-mobile-drawer { background:#0a100c !important;border:1px solid rgba(199,208,204,.15);border-top:0;padding:1rem 1.25rem 1.5rem; }
+.acharya-reveal { opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease; }
+.acharya-reveal.is-visible { opacity:1;transform:none; }
+@keyframes anc-float { 0%,100%{translate:0 0}50%{translate:0 -9px} }
+@keyframes anc-rotate { from{rotate:0deg}to{rotate:360deg} }
+@keyframes anc-sheen { 0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)} }
+@media (max-width:1023px) {
+ .acharya-hero-visual { grid-column:1/-1;grid-row:auto;width:min(100%,680px);margin:1rem auto 2rem; }
+ .acharya-hero-visual .cad-svg { max-height:360px; }
+}
+@media (max-width:640px) {
+ .acharya-hero-visual { padding:.55rem;border-radius:10px; }
+ .hero-visual-top,.hero-visual-bottom { font-size:8px; }
+ .acharya-code-visual { min-height:190px; }
+ .acharya-code-visual .cad-svg { max-height:205px; }
+ .acharya-social-links { width:100%;margin:1rem 0 0;flex-wrap:wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+ *,*::before,*::after { scroll-behavior:auto !important;animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important; }
+ .acharya-reveal { opacity:1;transform:none; }
+}
+
+.acharya-hero-eyebrow { margin:0 0 .15rem;color:#9eaaa4;font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.18em; }
+.acharya-hero-eyebrow span { color:var(--anc-green);padding:0 .25rem; }
+.acharya-footer-location { display:inline-block;margin-top:.55rem;color:#c4cec9;font-size:12px;letter-spacing:.04em; }
